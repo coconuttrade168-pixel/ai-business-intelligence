@@ -1,10 +1,11 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Information Filter</title>
+<title>AI 智能資訊過濾器</title>
+
 <style>
 :root {
   --bg: #f5f7fb;
@@ -14,75 +15,90 @@
   --line: #e7ebf2;
   --primary: #3459d5;
   --soft: #edf1ff;
+  --green: #16845b;
 }
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: Arial, sans-serif;
+  font-family: Arial, "Microsoft JhengHei", sans-serif;
 }
+
 header {
   background: #fff;
   border-bottom: 1px solid var(--line);
   padding: 25px 6%;
 }
+
 .header-inner {
   max-width: 1200px;
   margin: auto;
 }
+
 .logo {
   font-size: 23px;
   font-weight: 800;
 }
+
 .logo span { color: var(--primary); }
+
 .subtitle {
   color: var(--muted);
   margin-top: 8px;
   font-size: 14px;
 }
+
 main {
   max-width: 1200px;
   margin: 35px auto;
   padding: 0 20px;
 }
-.hero {
-  margin-bottom: 25px;
-}
+
+.hero { margin-bottom: 25px; }
+
 .hero h1 {
-  font-size: 30px;
+  font-size: 29px;
   margin: 0 0 10px;
 }
+
 .hero p {
   color: var(--muted);
   margin: 0;
-  line-height: 1.6;
+  line-height: 1.7;
 }
+
 .stats {
   display: flex;
   gap: 15px;
   flex-wrap: wrap;
   margin: 25px 0;
 }
+
 .stat {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 16px 20px;
-  min-width: 160px;
+  min-width: 155px;
 }
+
 .stat strong {
   display: block;
   font-size: 23px;
   margin-bottom: 5px;
 }
+
 .stat small { color: var(--muted); }
+
 .toolbar {
   display: flex;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
   margin: 25px 0 18px;
 }
+
 input {
   flex: 1;
   min-width: 220px;
@@ -92,7 +108,9 @@ input {
   font-size: 14px;
   outline: none;
 }
+
 input:focus { border-color: var(--primary); }
+
 button {
   cursor: pointer;
   border: 1px solid var(--line);
@@ -102,17 +120,20 @@ button {
   color: var(--text);
   font-size: 13px;
 }
+
 button.active {
   background: var(--primary);
   color: white;
   border-color: var(--primary);
 }
+
 .categories {
   display: flex;
   gap: 9px;
   flex-wrap: wrap;
   margin-bottom: 25px;
 }
+
 .section-heading {
   display: flex;
   justify-content: space-between;
@@ -120,19 +141,23 @@ button.active {
   gap: 10px;
   margin: 25px 0 15px;
 }
+
 .section-heading h2 {
   font-size: 19px;
   margin: 0;
 }
+
 #resultCount {
   color: var(--muted);
   font-size: 13px;
 }
+
 .news-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 15px;
 }
+
 .news-card {
   background: var(--card);
   border: 1px solid var(--line);
@@ -140,16 +165,18 @@ button.active {
   padding: 20px;
   display: flex;
   flex-direction: column;
-  min-height: 220px;
+  min-width: 0;
 }
+
 .news-meta {
   display: flex;
   justify-content: space-between;
   gap: 10px;
   color: var(--muted);
   font-size: 12px;
-  margin-bottom: 13px;
+  margin-bottom: 14px;
 }
+
 .tag {
   background: var(--soft);
   color: var(--primary);
@@ -157,32 +184,75 @@ button.active {
   border-radius: 5px;
   font-weight: 700;
 }
+
 .news-card h3 {
   font-size: 17px;
-  line-height: 1.45;
-  margin: 0 0 10px;
+  line-height: 1.5;
+  margin: 0 0 8px;
+  overflow-wrap: anywhere;
 }
-.news-card p {
-  color: #687386;
-  font-size: 13px;
+
+.translated-title {
+  color: var(--green);
+  font-size: 15px;
   line-height: 1.6;
-  margin: 0 0 18px;
+  font-weight: 600;
+  margin-bottom: 13px;
 }
+
+.original-label,
+.translation-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 5px;
+}
+
+.description {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #687386;
+  margin: 0 0 7px;
+  overflow-wrap: anywhere;
+}
+
+.translated-description {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text);
+  margin: 0 0 18px;
+  overflow-wrap: anywhere;
+}
+
+.translation-status {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0 0 15px;
+}
+
 .card-bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
   margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
 }
+
 .source {
   font-size: 12px;
   color: var(--muted);
+  overflow-wrap: anywhere;
 }
+
 .card-actions {
   display: flex;
   gap: 8px;
+  align-items: center;
+  flex-shrink: 0;
 }
+
 .read-link {
   text-decoration: none;
   background: var(--primary);
@@ -191,11 +261,14 @@ button.active {
   border-radius: 7px;
   font-size: 12px;
 }
+
 .favorite {
-  font-size: 17px;
+  font-size: 18px;
   padding: 5px 9px;
 }
+
 .favorite.saved { color: #e29a22; }
+
 .message {
   background: white;
   border: 1px solid var(--line);
@@ -204,13 +277,33 @@ button.active {
   text-align: center;
   color: var(--muted);
   grid-column: 1 / -1;
+  line-height: 1.8;
 }
+
+.load-more-wrap {
+  text-align: center;
+  margin: 25px 0;
+}
+
+#loadMoreButton {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+}
+
+#loadMoreButton:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
 footer {
   text-align: center;
   padding: 35px 15px;
   color: var(--muted);
   font-size: 12px;
 }
+
 @media(max-width: 700px) {
   .news-grid { grid-template-columns: 1fr; }
   .hero h1 { font-size: 25px; }
@@ -224,32 +317,35 @@ footer {
 
 <header>
   <div class="header-inner">
-    <div class="logo">AI <span>Information Filter</span></div>
-    <div class="subtitle">Less noise. More useful information.</div>
+    <div class="logo">AI <span>智能資訊過濾器</span></div>
+    <div class="subtitle">減少資訊噪音，找到真正重要的消息。</div>
   </div>
 </header>
 
 <main>
+
   <section class="hero">
-    <h1>Your Information Dashboard</h1>
+    <h1>我的資訊儀表板</h1>
     <p>
-      Discover important developments across AI, technology,
-      finance, crypto, business, science and psychology.
+      探索人工智慧、科技、金融、加密貨幣、商業、科學及心理學的最新資訊。
+      每篇新聞同時提供英文原文及繁體中文翻譯。
     </p>
   </section>
 
   <section class="stats">
     <div class="stat">
       <strong id="totalArticles">--</strong>
-      <small>Available Articles</small>
+      <small>最近 7 天的文章</small>
     </div>
+
     <div class="stat">
-      <strong id="categoryCount">7</strong>
-      <small>Information Categories</small>
+      <strong>7</strong>
+      <small>資訊分類</small>
     </div>
+
     <div class="stat">
       <strong id="lastUpdated">--</strong>
-      <small>Last Updated</small>
+      <small>資料最後更新</small>
     </div>
   </section>
 
@@ -257,71 +353,75 @@ footer {
     <input
       id="searchInput"
       type="search"
-      placeholder="Search news, topics or sources..."
+      placeholder="搜尋新聞、主題或來源..."
     >
-    <button id="allButton" class="active" onclick="selectCategory('All')">
-      All News
+
+    <button id="allButton" class="active" data-action="all">
+      全部資訊
     </button>
-    <button id="savedButton" onclick="showSaved()">
-      ★ Saved
+
+    <button id="savedButton" data-action="saved">
+      ★ 我的收藏
     </button>
   </div>
 
   <div class="categories" id="categories">
-    <button onclick="selectCategory('AI')">AI</button>
-    <button onclick="selectCategory('Technology')">Technology</button>
-    <button onclick="selectCategory('Finance')">Finance</button>
-    <button onclick="selectCategory('Crypto')">Crypto</button>
-    <button onclick="selectCategory('Business')">Business</button>
-    <button onclick="selectCategory('Science')">Science</button>
-    <button onclick="selectCategory('Psychology')">Psychology</button>
+    <button class="active" data-category="All">全部</button>
+    <button data-category="AI">人工智慧</button>
+    <button data-category="Technology">科技</button>
+    <button data-category="Finance">金融</button>
+    <button data-category="Crypto">加密貨幣</button>
+    <button data-category="Business">商業</button>
+    <button data-category="Science">科學</button>
+    <button data-category="Psychology">心理學</button>
   </div>
 
   <div class="section-heading">
-    <h2 id="sectionTitle">Latest Information</h2>
-    <span id="resultCount">Loading...</span>
+    <h2 id="sectionTitle">最新資訊</h2>
+    <span id="resultCount">正在載入...</span>
   </div>
 
   <section class="news-grid" id="newsGrid">
-    <div class="message">Loading information...</div>
+    <div class="message">正在載入新聞資料，請稍候...</div>
   </section>
+
+  <div class="load-more-wrap">
+    <button id="loadMoreButton" hidden>載入更多文章</button>
+  </div>
+
 </main>
 
 <footer>
-  AI Information Filter · Independent Information Dashboard
+  AI 智能資訊過濾器 · 中英文雙語新聞平台
 </footer>
 
 <script>
+const CATEGORY_NAMES = {
+  AI: "人工智慧",
+  Technology: "科技",
+  Finance: "金融",
+  Crypto: "加密貨幣",
+  Business: "商業",
+  Science: "科學",
+  Psychology: "心理學"
+};
+
+const PAGE_SIZE = 12;
+
 let allArticles = [];
 let currentCategory = "All";
 let savedOnly = false;
+let displayedLimit = PAGE_SIZE;
+let renderToken = 0;
 
-const savedArticles = new Set(
-  JSON.parse(localStorage.getItem("savedArticles") || "[]")
-);
+let savedArticles = new Set();
 
-const categories = [
-  "AI",
-  "Technology",
-  "Finance",
-  "Crypto",
-  "Business",
-  "Science",
-  "Psychology"
-];
-
-function formatDate(dateString) {
-  if (!dateString) return "Date unavailable";
-
-  const date = new Date(dateString);
-
-  if (isNaN(date.getTime())) return "Date unavailable";
-
-  return date.toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "short",
-    day: "numeric"
-  });
+try {
+  savedArticles = new Set(
+    JSON.parse(localStorage.getItem("savedArticles") || "[]")
+  );
+} catch {
+  savedArticles = new Set();
 }
 
 function escapeHTML(value) {
@@ -334,17 +434,147 @@ function escapeHTML(value) {
   })[char]);
 }
 
+function formatDate(dateString) {
+  if (!dateString) return "日期不明";
+
+  const date = new Date(dateString);
+
+  if (isNaN(date.getTime())) return "日期不明";
+
+  return date.toLocaleDateString("zh-TW", {
+    year: "numeric",
+    month: "short",
+    day: "numeric"
+  });
+}
+
+function formatDateTime(dateString) {
+  if (!dateString) return "未知";
+
+  const date = new Date(dateString);
+
+  if (isNaN(date.getTime())) return "未知";
+
+  return date.toLocaleString("zh-TW", {
+    month: "numeric",
+    day: "numeric",
+    hour: "2-digit",
+    minute: "2-digit"
+  });
+}
+
 function getRecentArticles(articles) {
   const now = Date.now();
   const sevenDays = 7 * 24 * 60 * 60 * 1000;
 
-  return articles.filter(article => {
-    const date = new Date(article.published).getTime();
+  return articles
+    .filter(article => {
+      const date = new Date(article.published).getTime();
 
-    return !isNaN(date) &&
-      date <= now &&
-      now - date <= sevenDays;
-  });
+      return !isNaN(date) &&
+        date <= now &&
+        now - date <= sevenDays;
+    })
+    .sort((a, b) => {
+      return new Date(b.published) - new Date(a.published);
+    });
+}
+
+// 翻譯快取：同一段文字不需要重複翻譯
+function getTranslationCache() {
+  try {
+    return JSON.parse(
+      localStorage.getItem("translationCache") || "{}"
+    );
+  } catch {
+    return {};
+  }
+}
+
+function saveTranslationCache(cache) {
+  try {
+    localStorage.setItem(
+      "translationCache",
+      JSON.stringify(cache)
+    );
+  } catch (error) {
+    console.warn("翻譯快取無法儲存", error);
+  }
+}
+
+// 使用免費公開翻譯介面
+async function translateText(text) {
+  if (!text || !text.trim()) return "";
+
+  const cache = getTranslationCache();
+
+  if (cache[text]) return cache[text];
+
+  const url =
+    "https://translate.googleapis.com/translate_a/single" +
+    "?client=gtx&sl=auto&tl=zh-TW&dt=t&q=" +
+    encodeURIComponent(text);
+
+  const response = await fetch(url);
+
+  if (!response.ok) {
+    throw new Error("Translation request failed");
+  }
+
+  const data = await response.json();
+
+  const translated = (data[0] || [])
+    .map(part => part[0] || "")
+    .join("");
+
+  if (!translated) {
+    throw new Error("Empty translation");
+  }
+
+  cache[text] = translated;
+  saveTranslationCache(cache);
+
+  return translated;
+}
+
+async function translateArticle(article, card, token) {
+  const titleElement = card.querySelector(".translated-title");
+  const descriptionElement =
+    card.querySelector(".translated-description");
+  const statusElement = card.querySelector(".translation-status");
+
+  try {
+    const titleTranslation = await translateText(article.title || "");
+
+    if (token !== renderToken || !card.isConnected) return;
+
+    titleElement.textContent = titleTranslation || "暫無翻譯";
+
+    if (article.description) {
+      const descriptionTranslation =
+        await translateText(article.description);
+
+      if (token !== renderToken || !card.isConnected) return;
+
+      descriptionElement.textContent =
+        descriptionTranslation || "暫無翻譯";
+    } else {
+      descriptionElement.textContent = "原始新聞沒有提供簡介。";
+    }
+
+    statusElement.textContent = "✓ 中文翻譯完成";
+    statusElement.style.color = "var(--green)";
+
+  } catch (error) {
+    console.warn("翻譯暫時不可用：", error);
+
+    if (token !== renderToken || !card.isConnected) return;
+
+    titleElement.textContent = "暫時無法翻譯，請參考英文原文。";
+    descriptionElement.textContent =
+      "中文翻譯服務目前不可用，稍後可以重新載入頁面。";
+    statusElement.textContent = "翻譯服務暫時不可用";
+  }
 }
 
 async function loadNews() {
@@ -354,20 +584,22 @@ async function loadNews() {
     const response = await fetch("./data/articles.json");
 
     if (!response.ok) {
-      throw new Error("Could not load articles.json");
+      throw new Error("找不到 data/articles.json");
     }
 
     const data = await response.json();
 
-    allArticles = getRecentArticles(data.articles || []);
+    allArticles = getRecentArticles(data.articles || [])
+      .map((article, index) => ({
+        ...article,
+        _index: index
+      }));
 
     document.getElementById("totalArticles").textContent =
       allArticles.length;
 
     document.getElementById("lastUpdated").textContent =
-      data.updated_at
-        ? formatDate(data.updated_at)
-        : "Unknown";
+      formatDateTime(data.updated_at);
 
     renderNews();
 
@@ -376,19 +608,20 @@ async function loadNews() {
 
     grid.innerHTML = `
       <div class="message">
-        Unable to load information.<br>
-        Please check whether data/articles.json exists.
+        無法載入新聞資料。<br>
+        請確認 data/articles.json 是否存在。
       </div>
     `;
 
     document.getElementById("resultCount").textContent =
-      "Loading failed";
+      "載入失敗";
   }
 }
 
 function selectCategory(category) {
   currentCategory = category;
   savedOnly = false;
+  displayedLimit = PAGE_SIZE;
 
   document.getElementById("savedButton").classList.remove("active");
   document.getElementById("allButton").classList.toggle(
@@ -399,7 +632,7 @@ function selectCategory(category) {
   document.querySelectorAll("#categories button").forEach(button => {
     button.classList.toggle(
       "active",
-      button.textContent === category
+      button.dataset.category === category
     );
   });
 
@@ -409,6 +642,7 @@ function selectCategory(category) {
 function showSaved() {
   savedOnly = true;
   currentCategory = "All";
+  displayedLimit = PAGE_SIZE;
 
   document.getElementById("savedButton").classList.add("active");
   document.getElementById("allButton").classList.remove("active");
@@ -427,18 +661,91 @@ function toggleFavorite(link) {
     savedArticles.add(link);
   }
 
-  localStorage.setItem(
-    "savedArticles",
-    JSON.stringify([...savedArticles])
-  );
+  try {
+    localStorage.setItem(
+      "savedArticles",
+      JSON.stringify([...savedArticles])
+    );
+  } catch (error) {
+    console.warn("收藏無法儲存", error);
+  }
 
   renderNews();
+}
+
+function createCard(article) {
+  const card = document.createElement("article");
+  card.className = "news-card";
+  card.dataset.index = article._index;
+
+  const safeLink = (() => {
+    try {
+      const url = new URL(article.link);
+      return ["http:", "https:"].includes(url.protocol)
+        ? url.href
+        : "";
+    } catch {
+      return "";
+    }
+  })();
+
+  const isSaved = savedArticles.has(article.link);
+  const categoryName =
+    CATEGORY_NAMES[article.category] || article.category || "其他";
+
+  card.innerHTML = `
+    <div class="news-meta">
+      <span class="tag">${escapeHTML(categoryName)}</span>
+      <span>${escapeHTML(formatDate(article.published))}</span>
+    </div>
+
+    <div class="original-label">英文原文 ORIGINAL</div>
+    <h3>${escapeHTML(article.title)}</h3>
+
+    <div class="translation-label">繁體中文翻譯 TRANSLATION</div>
+    <div class="translated-title">正在翻譯標題...</div>
+
+    <div class="original-label">英文簡介 ENGLISH SUMMARY</div>
+    <p class="description">
+      ${escapeHTML(article.description || "沒有提供英文簡介。")}
+    </p>
+
+    <div class="translation-label">中文翻譯 CHINESE TRANSLATION</div>
+    <p class="translated-description">正在翻譯簡介...</p>
+
+    <p class="translation-status">翻譯準備中...</p>
+
+    <div class="card-bottom">
+      <span class="source">${escapeHTML(article.source || "未知來源")}</span>
+
+      <div class="card-actions">
+        <button
+          class="favorite ${isSaved ? "saved" : ""}"
+          data-action="favorite"
+          data-index="${article._index}"
+          title="收藏文章"
+        >${isSaved ? "★" : "☆"}</button>
+
+          ${safeLink
+            ? `<a class="read-link"
+                 href="${escapeHTML(safeLink)}"
+                 target="_blank"
+                 rel="noopener noreferrer">閱讀原文 ↗</a>`
+            : `<span class="source">原文連結不可用</span>`
+          }
+      </div>
+    </div>
+  `;
+
+  return card;
 }
 
 function renderNews() {
   const grid = document.getElementById("newsGrid");
   const search = document.getElementById("searchInput")
     .value.toLowerCase().trim();
+
+  const token = ++renderToken;
 
   let filtered = allArticles.filter(article => {
     const categoryMatch =
@@ -462,67 +769,79 @@ function renderNews() {
 
   document.getElementById("sectionTitle").textContent =
     savedOnly
-      ? "Saved Articles"
+      ? "我的收藏"
       : currentCategory === "All"
-        ? "Latest Information"
-        : currentCategory + " Information";
+        ? "最新資訊"
+        : CATEGORY_NAMES[currentCategory] + "資訊";
 
   document.getElementById("resultCount").textContent =
-    filtered.length + " articles";
+    `共找到 ${filtered.length} 篇文章`;
 
-  if (filtered.length === 0) {
+  const visibleArticles = filtered.slice(0, displayedLimit);
+
+  grid.innerHTML = "";
+
+  if (visibleArticles.length === 0) {
     grid.innerHTML = `
       <div class="message">
-        No matching articles found.
+        找不到符合條件的文章。<br>
+        可以試試其他關鍵字或分類。
       </div>
     `;
-    return;
+  } else {
+    visibleArticles.forEach(article => {
+      const card = createCard(article);
+      grid.appendChild(card);
+
+      // 同時最多處理少量翻譯，避免一次送出太多請求
+      translateArticle(article, card, token);
+    });
   }
 
-  grid.innerHTML = filtered.map(article => {
-    const link = escapeHTML(article.link);
-    const title = escapeHTML(article.title);
-    const description = escapeHTML(article.description);
-    const source = escapeHTML(article.source);
-    const category = escapeHTML(article.category);
-    const date = formatDate(article.published);
-    const saved = savedArticles.has(article.link);
+  const loadMoreButton =
+    document.getElementById("loadMoreButton");
 
-    return `
-      <article class="news-card">
-        <div class="news-meta">
-          <span class="tag">${category}</span>
-          <span>${date}</span>
-        </div>
-
-        <h3>${title}</h3>
-        <p>${description || "No description available."}</p>
-
-        <div class="card-bottom">
-          <span class="source">${source}</span>
-
-          <div class="card-actions">
-            <button
-              class="favorite ${saved ? "saved" : ""}"
-              onclick="toggleFavorite(${JSON.stringify(article.link).replace(/</g, '\\u003c')})"
-              title="Save article"
-            >${saved ? "★" : "☆"}</button>
-
-            <a
-              class="read-link"
-              href="${link}"
-              target="_blank"
-              rel="noopener noreferrer"
-            >Read More ↗</a>
-          </div>
-        </div>
-      </article>
-    `;
-  }).join("");
+  loadMoreButton.hidden = filtered.length <= displayedLimit;
+  loadMoreButton.textContent = "載入更多文章";
 }
 
 document.getElementById("searchInput")
-  .addEventListener("input", renderNews);
+  .addEventListener("input", () => {
+    displayedLimit = PAGE_SIZE;
+    renderNews();
+  });
+
+document.getElementById("categories")
+  .addEventListener("click", event => {
+    const button = event.target.closest("button[data-category]");
+    if (button) selectCategory(button.dataset.category);
+  });
+
+document.getElementById("allButton")
+  .addEventListener("click", () => selectCategory("All"));
+
+document.getElementById("savedButton")
+  .addEventListener("click", showSaved);
+
+document.getElementById("newsGrid")
+  .addEventListener("click", event => {
+    const button = event.target.closest(
+      'button[data-action="favorite"]'
+    );
+
+    if (!button) return;
+
+    const index = Number(button.dataset.index);
+    const article = allArticles[index];
+
+    if (article) toggleFavorite(article.link);
+  });
+
+document.getElementById("loadMoreButton")
+  .addEventListener("click", () => {
+    displayedLimit += PAGE_SIZE;
+    renderNews();
+  });
 
 loadNews();
 </script>
