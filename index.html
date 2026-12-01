@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Business Intelligence Center</title>
+<style>
+:root {
+  --bg: #0b1120;
+  --panel: #131d30;
+  --panel2: #19253a;
+  --border: #26344b;
+  --text: #e8eef8;
+  --muted: #8b9bb2;
+  --blue: #5794f7;
+  --green: #42c99a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+.layout { display: flex; min-height: 100vh; }
+.sidebar {
+  width: 245px;
+  background: #0e1728;
+  border-right: 1px solid var(--border);
+  padding: 28px 18px;
+  flex-shrink: 0;
+}
+.brand { font-size: 19px; font-weight: bold; line-height: 1.5; }
+.brand span { color: var(--blue); }
+.brand small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+.nav-title {
+  font-size: 10px;
+  color: var(--muted);
+  margin: 38px 10px 12px;
+  letter-spacing: 1.5px;
+}
+.nav-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 13px 12px;
+  margin: 5px 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #aab8cc;
+  cursor: pointer;
+  font-size: 13px;
+}
+.nav-item:hover, .nav-item.active {
+  background: #1b2d49;
+  color: white;
+}
+.nav-item.active { border-left: 3px solid var(--blue); }
+.sidebar-bottom {
+  margin-top: 65px;
+  padding: 14px;
+  background: var(--panel);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+.main { flex: 1; min-width: 0; }
+.topbar {
+  height: 75px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 35px;
+}
+.topbar span { color: var(--muted); font-size: 12px; }
+.content { padding: 35px; max-width: 1250px; margin: auto; }
+h1 { font-size: 27px; margin: 0 0 10px; }
+.subtitle { color: var(--muted); font-size: 13px; }
+.welcome {
+  margin-top: 28px;
+  padding: 30px;
+  border: 1px solid #29466c;
+  border-radius: 14px;
+  background: linear-gradient(120deg,#172e4d,#162137);
+}
+.welcome h2 { font-size: 22px; margin: 0 0 12px; }
+.welcome p {
+  color: #a9b9ce;
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 650px;
+}
+.primary {
+  background: var(--blue);
+  color: white;
+  border: 0;
+  border-radius: 7px;
+  padding: 11px 18px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.primary:hover { opacity: .85; }
+.section-title {
+  margin: 35px 0 18px;
+  font-size: 16px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 16px;
+}
+.module {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px;
+  cursor: pointer;
+  transition: .2s;
+}
+.module:hover {
+  border-color: var(--blue);
+  transform: translateY(-2px);
+}
+.module-icon { font-size: 25px; margin-bottom: 17px; }
+.module h3 { margin: 0 0 10px; font-size: 15px; }
+.module p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  min-height: 40px;
+}
+.module a {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: bold;
+}
+.status {
+  display: inline-block;
+  font-size: 10px;
+  color: var(--green);
+  background: #14352f;
+  padding: 5px 9px;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+.info {
+  margin-top: 30px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.page { display: none; }
+.page.active { display: block; }
+.module-page {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 25px;
+}
+.module-page p { color: var(--muted); line-height: 1.8; font-size: 13px; }
+@media(max-width:700px) {
+  .sidebar { width: 70px; padding: 20px 8px; }
+  .brand { font-size: 10px; }
+  .brand small, .nav-title, .nav-item span, .sidebar-bottom { display: none; }
+  .nav-item { text-align: center; font-size: 19px; padding: 13px 2px; }
+  .topbar { padding: 0 15px; }
+  .content { padding: 22px 15px; }
+  .grid { grid-template-columns: 1fr; }
+  .welcome { padding: 22px; }
+}
+</style>
+</head>
+<body>
+
+<div class="layout">
+
+<aside class="sidebar">
+  <div class="brand">
+    AI <span>INTELLIGENCE</span>
+    <small>BUSINESS CENTER</small>
+  </div>
+
+  <div class="nav-title">MAIN MENU</div>
+
+  <button class="nav-item active" onclick="showPage('dashboard',this)">
+    🏠 <span>Dashboard</span>
+  </button>
+  <button class="nav-item" onclick="showPage('supplier',this)">
+    📦 <span>Supplier Intelligence</span>
+  </button>
+  <button class="nav-item" onclick="showPage('product',this)">
+    📊 <span>Product Intelligence</span>
+  </button>
+  <button class="nav-item" onclick="showPage('customer',this)">
+    👥 <span>Customer Intelligence</span>
+  </button>
+  <button class="nav-item" onclick="showPage('market',this)">
+    🌎 <span>Market Intelligence</span>
+  </button>
+
+  <div class="sidebar-bottom">
+    SYSTEM VERSION<br>
+    Version 1.0.0<br>
+    <span style="color:#42c99a">● System Ready</span>
+  </div>
+</aside>
+
+<main class="main">
+  <header class="topbar">
+    <strong>Business Intelligence Center</strong>
+    <span id="date"></span>
+  </header>
+
+  <div class="content">
+
+    <section class="page active" id="dashboard">
+      <h1>Dashboard</h1>
+      <div class="subtitle">Your business intelligence workspace.</div>
+
+      <div class="welcome">
+        <h2>Welcome to your Intelligence Center.</h2>
+        <p>
+          Analyze business opportunities, evaluate products,
+          compare suppliers and make smarter business decisions.
+          Everything starts here.
+        </p>
+        <button class="primary" onclick="showPage('supplier')">
+          Start New Analysis →
+        </button>
+      </div>
+
+      <h2 class="section-title">Intelligence Modules</h2>
+
+      <div class="grid">
+        <div class="module" onclick="showPage('supplier')">
+          <div class="module-icon">📦</div>
+          <h3>Supplier Intelligence</h3>
+          <p>Compare supplier quotations, costs, MOQ and delivery times.</p>
+          <a>Explore Module →</a><br>
+          <span class="status">● Ready for development</span>
+        </div>
+
+        <div class="module" onclick="showPage('product')">
+          <div class="module-icon">📊</div>
+          <h3>Product Intelligence</h3>
+          <p>Evaluate product profitability, costs and business potential.</p>
+          <a>Explore Module →</a><br>
+          <span class="status">● Ready for development</span>
+        </div>
+
+        <div class="module" onclick="showPage('customer')">
+          <div class="module-icon">👥</div>
+          <h3>Customer Intelligence</h3>
+          <p>Organize customer inquiries and generate business responses.</p>
+          <a>Explore Module →</a><br>
+          <span class="status">● Ready for development</span>
+        </div>
+
+        <div class="module" onclick="showPage('market')">
+          <div class="module-icon">🌎</div>
+          <h3>Market Intelligence</h3>
+          <p>Track market developments and discover business opportunities.</p>
+          <a>Explore Module →</a><br>
+          <span class="status">● Ready for development</span>
+        </div>
+      </div>
+
+      <div class="info">
+        <strong style="color:#e8eef8">About this system</strong><br>
+        This platform is designed to support business research,
+        analysis and decision-making. More intelligent tools
+        will be added as the project develops.
+      </div>
+    </section>
+
+    <section class="page" id="supplier">
+      <h1>Supplier Intelligence</h1>
+      <div class="subtitle">Supplier research and quotation analysis.</div>
+      <div class="module-page">
+        <h3>📦 Supplier Analysis</h3>
+        <p>Compare supplier prices, minimum order quantities,
+        shipping costs and delivery times.</p>
+        <span class="status">Coming in Development Phase 2</span>
+      </div>
+    </section>
+
+    <section class="page" id="product">
+      <h1>Product Intelligence</h1>
+      <div class="subtitle">Product profitability and evaluation.</div>
+      <div class="module-page">
+        <h3>📊 Product Analysis</h3>
+        <p>Evaluate product costs, selling prices, expenses
+        and estimated profit margins.</p>
+        <span class="status">Coming in Development Phase 2</span>
+      </div>
+    </section>
+
+    <section class="page" id="customer">
+      <h1>Customer Intelligence</h1>
+      <div class="subtitle">Customer information and sales support.</div>
+      <div class="module-page">
+        <h3>👥 Customer Analysis</h3>
+        <p>Organize customer inquiries, understand requirements
+        and prepare professional business responses.</p>
+        <span class="status">Coming in Development Phase 2</span>
+      </div>
+    </section>
+
+    <section class="page" id="market">
+      <h1>Market Intelligence</h1>
+      <div class="subtitle">Market research and opportunity discovery.</div>
+      <div class="module-page">
+        <h3>🌎 Market Research</h3>
+        <p>Collect industry information, identify trends
+        and explore new business opportunities.</p>
+        <span class="status">Coming in Development Phase 2</span>
+      </div>
+    </section>
+
+  </div>
+</main>
+</div>
+
+<script>
+function showPage(pageId, button) {
+  document.querySelectorAll('.page').forEach(page => {
+    page.classList.remove('active');
+  });
+
+  document.getElementById(pageId).classList.add('active');
+
+  document.querySelectorAll('.nav-item').forEach(item => {
+    item.classList.remove('active');
+  });
+
+  if (button) {
+    button.classList.add('active');
+  } else {
+    document.querySelectorAll('.nav-item').forEach(item => {
+      if (item.getAttribute('onclick').includes(pageId)) {
+        item.classList.add('active');
+      }
+    });
+  }
+
+  window.scrollTo(0,0);
+}
+
+document.getElementById('date').textContent =
+  new Date().toLocaleDateString('en-US', {
+    weekday: 'short',
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric'
+  });
+</script>
+
+</body>
+</html>
