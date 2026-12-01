@@ -1,473 +1,530 @@
 
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Information Filter</title>
 <style>
 :root {
-  --bg:#f5f7fb;
-  --panel:#ffffff;
-  --text:#172033;
-  --muted:#7b8496;
-  --line:#e8ebf1;
-  --blue:#3568e8;
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --text: #172033;
+  --muted: #748094;
+  --line: #e7ebf2;
+  --primary: #3459d5;
+  --soft: #edf1ff;
 }
-* { box-sizing:border-box; }
+* { box-sizing: border-box; }
 body {
-  margin:0;
-  font-family:Arial,"Microsoft JhengHei",sans-serif;
-  background:var(--bg);
-  color:var(--text);
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
 }
 header {
-  background:#111c30;
-  color:white;
-  padding:24px 6%;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  padding: 25px 6%;
 }
 .header-inner {
-  max-width:1200px;
-  margin:auto;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
+  max-width: 1200px;
+  margin: auto;
 }
-.brand { font-size:19px; font-weight:700; }
-.brand span { color:#83b5ff; }
-.header-note { font-size:12px; color:#b8c5d9; }
-main { max-width:1200px; margin:30px auto; padding:0 20px; }
-.welcome {
-  background:linear-gradient(120deg,#243d69,#3568a8);
-  color:white;
-  padding:30px;
-  border-radius:16px;
-  margin-bottom:24px;
+.logo {
+  font-size: 23px;
+  font-weight: 800;
 }
-.welcome h1 { margin:0 0 10px; font-size:28px; }
-.welcome p { margin:0; color:#dce8fa; line-height:1.7; }
+.logo span { color: var(--primary); }
+.subtitle {
+  color: var(--muted);
+  margin-top: 8px;
+  font-size: 14px;
+}
+main {
+  max-width: 1200px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+.hero {
+  margin-bottom: 25px;
+}
+.hero h1 {
+  font-size: 30px;
+  margin: 0 0 10px;
+}
+.hero p {
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.6;
+}
 .stats {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
-  margin-top:24px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 25px 0;
 }
 .stat {
-  background:rgba(255,255,255,.12);
-  padding:14px;
-  border-radius:10px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 20px;
+  min-width: 160px;
 }
-.stat strong { display:block; font-size:25px; margin-bottom:5px; }
-.stat small { color:#dce8fa; }
-.section-title {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:10px;
-  margin:26px 0 14px;
+.stat strong {
+  display: block;
+  font-size: 23px;
+  margin-bottom: 5px;
 }
-.section-title h2 { font-size:18px; margin:0; }
-.section-title small { color:var(--muted); }
-.categories {
-  display:flex;
-  flex-wrap:wrap;
-  gap:9px;
-}
-.category {
-  border:1px solid var(--line);
-  background:white;
-  color:#465168;
-  border-radius:20px;
-  padding:9px 15px;
-  cursor:pointer;
-  font-size:13px;
-}
-.category.active {
-  background:var(--blue);
-  color:white;
-  border-color:var(--blue);
-}
+.stat small { color: var(--muted); }
 .toolbar {
-  display:flex;
-  gap:10px;
-  margin:18px 0;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 25px 0 18px;
 }
 input {
-  flex:1;
-  min-width:0;
-  padding:12px 14px;
-  border:1px solid var(--line);
-  border-radius:9px;
-  font-size:14px;
-  outline:none;
+  flex: 1;
+  min-width: 220px;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font-size: 14px;
+  outline: none;
 }
-input:focus { border-color:var(--blue); }
-.action {
-  border:1px solid var(--line);
-  background:white;
-  border-radius:9px;
-  padding:10px 14px;
-  cursor:pointer;
-  color:#465168;
+input:focus { border-color: var(--primary); }
+button {
+  cursor: pointer;
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 13px;
 }
-.action.active {
-  background:#eaf0ff;
-  color:var(--blue);
-  border-color:#cbd8ff;
+button.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
 }
-.article-list {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:14px;
+.categories {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
 }
-.article {
-  background:var(--panel);
-  border:1px solid var(--line);
-  border-radius:12px;
-  padding:19px;
-  display:flex;
-  flex-direction:column;
-  min-height:205px;
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 25px 0 15px;
 }
-.article-top {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:10px;
+.section-heading h2 {
+  font-size: 19px;
+  margin: 0;
+}
+#resultCount {
+  color: var(--muted);
+  font-size: 13px;
+}
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+.news-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+}
+.news-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 13px;
 }
 .tag {
-  font-size:11px;
-  padding:5px 9px;
-  border-radius:20px;
-  background:#edf2ff;
-  color:#3568e8;
+  background: var(--soft);
+  color: var(--primary);
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-weight: 700;
 }
-.article h3 { font-size:16px; line-height:1.5; margin:13px 0 8px; }
-.article p { font-size:13px; color:#687286; line-height:1.7; margin:0 0 15px; }
-.article-bottom {
-  margin-top:auto;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:8px;
+.news-card h3 {
+  font-size: 17px;
+  line-height: 1.45;
+  margin: 0 0 10px;
 }
-.article-bottom small { color:var(--muted); }
-.article-actions { display:flex; gap:7px; }
-.article-actions button {
-  border:1px solid var(--line);
-  background:white;
-  padding:7px 9px;
-  border-radius:7px;
-  cursor:pointer;
-  font-size:12px;
+.news-card p {
+  color: #687386;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 18px;
 }
-.article-actions button:hover { background:#f0f4ff; }
-.empty {
-  grid-column:1/-1;
-  text-align:center;
-  padding:45px 15px;
-  color:var(--muted);
-  background:white;
-  border-radius:12px;
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+}
+.source {
+  font-size: 12px;
+  color: var(--muted);
+}
+.card-actions {
+  display: flex;
+  gap: 8px;
+}
+.read-link {
+  text-decoration: none;
+  background: var(--primary);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 7px;
+  font-size: 12px;
+}
+.favorite {
+  font-size: 17px;
+  padding: 5px 9px;
+}
+.favorite.saved { color: #e29a22; }
+.message {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 35px;
+  text-align: center;
+  color: var(--muted);
+  grid-column: 1 / -1;
 }
 footer {
-  text-align:center;
-  color:var(--muted);
-  font-size:12px;
-  padding:35px 15px;
+  text-align: center;
+  padding: 35px 15px;
+  color: var(--muted);
+  font-size: 12px;
 }
-@media(max-width:650px) {
-  .article-list { grid-template-columns:1fr; }
-  .stats { grid-template-columns:1fr 1fr; }
-  .header-inner { align-items:flex-start; flex-direction:column; }
-  .welcome { padding:22px; }
-  .welcome h1 { font-size:23px; }
-  .toolbar { flex-wrap:wrap; }
-  .toolbar input { flex-basis:100%; }
+@media(max-width: 700px) {
+  .news-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 25px; }
+  header { padding: 20px; }
+  main { margin-top: 25px; }
 }
 </style>
 </head>
+
 <body>
 
 <header>
   <div class="header-inner">
-    <div class="brand">🧠 AI <span>Information Filter</span></div>
-    <div class="header-note">PERSONAL INTELLIGENCE DASHBOARD · V1.0</div>
+    <div class="logo">AI <span>Information Filter</span></div>
+    <div class="subtitle">Less noise. More useful information.</div>
   </div>
 </header>
 
 <main>
-  <section class="welcome">
-    <h1>Your Daily Intelligence</h1>
-    <p>Less noise. More useful information.<br>
-    集中資訊、過濾雜訊，找出真正值得關注的內容。</p>
-    <div class="stats">
-      <div class="stat">
-        <strong id="totalCount">0</strong>
-        <small>Available Articles</small>
-      </div>
-      <div class="stat">
-        <strong>7</strong>
-        <small>Topics Tracking</small>
-      </div>
-      <div class="stat">
-        <strong id="savedCount">0</strong>
-        <small>My Collection</small>
-      </div>
+  <section class="hero">
+    <h1>Your Information Dashboard</h1>
+    <p>
+      Discover important developments across AI, technology,
+      finance, crypto, business, science and psychology.
+    </p>
+  </section>
+
+  <section class="stats">
+    <div class="stat">
+      <strong id="totalArticles">--</strong>
+      <small>Available Articles</small>
+    </div>
+    <div class="stat">
+      <strong id="categoryCount">7</strong>
+      <small>Information Categories</small>
+    </div>
+    <div class="stat">
+      <strong id="lastUpdated">--</strong>
+      <small>Last Updated</small>
     </div>
   </section>
 
-  <div class="section-title">
-    <h2>Information Categories</h2>
-    <small>選擇你想查看的資訊</small>
-  </div>
-
-  <div class="categories" id="categories"></div>
-
-  <div class="section-title">
-    <h2 id="feedTitle">Latest Information</h2>
-    <small id="resultCount"></small>
-  </div>
-
   <div class="toolbar">
-    <input id="searchInput" type="search" placeholder="搜尋文章標題或內容...">
-    <button class="action" id="savedButton">⭐ My Collection</button>
-    <button class="action" id="allButton">全部文章</button>
+    <input
+      id="searchInput"
+      type="search"
+      placeholder="Search news, topics or sources..."
+    >
+    <button id="allButton" class="active" onclick="selectCategory('All')">
+      All News
+    </button>
+    <button id="savedButton" onclick="showSaved()">
+      ★ Saved
+    </button>
   </div>
 
-  <div class="article-list" id="articleList"></div>
+  <div class="categories" id="categories">
+    <button onclick="selectCategory('AI')">AI</button>
+    <button onclick="selectCategory('Technology')">Technology</button>
+    <button onclick="selectCategory('Finance')">Finance</button>
+    <button onclick="selectCategory('Crypto')">Crypto</button>
+    <button onclick="selectCategory('Business')">Business</button>
+    <button onclick="selectCategory('Science')">Science</button>
+    <button onclick="selectCategory('Psychology')">Psychology</button>
+  </div>
+
+  <div class="section-heading">
+    <h2 id="sectionTitle">Latest Information</h2>
+    <span id="resultCount">Loading...</span>
+  </div>
+
+  <section class="news-grid" id="newsGrid">
+    <div class="message">Loading information...</div>
+  </section>
 </main>
 
 <footer>
-  AI Information Filter · Personal Research Dashboard<br>
-  Version 1.0 · Sample information for demonstration
+  AI Information Filter · Independent Information Dashboard
 </footer>
 
 <script>
+let allArticles = [];
+let currentCategory = "All";
+let savedOnly = false;
+
+const savedArticles = new Set(
+  JSON.parse(localStorage.getItem("savedArticles") || "[]")
+);
+
 const categories = [
-  "All","AI","Technology","Finance","Crypto",
-  "Business","Science","Psychology"
+  "AI",
+  "Technology",
+  "Finance",
+  "Crypto",
+  "Business",
+  "Science",
+  "Psychology"
 ];
 
-const articles = [
-  {
-    id:1, category:"AI",
-    title:"AI Agents 正在改變自動化工作流程",
-    description:"探索 AI Agent 如何執行多步驟任務、自動整理資料，以及協助個人和企業提高效率。",
-    source:"AI Research", time:"示範資料"
-  },
-  {
-    id:2, category:"AI",
-    title:"小型 AI 模型的發展與應用",
-    description:"本地運行 AI 模型有什麼優勢？從成本、隱私到硬體需求，了解技術發展方向。",
-    source:"AI Technology", time:"示範資料"
-  },
-  {
-    id:3, category:"Technology",
-    title:"個人 AI 電腦的未來",
-    description:"AI PC、NPU 和本地模型可能如何改變一般人的電腦使用方式？",
-    source:"Technology", time:"示範資料"
-  },
-  {
-    id:4, category:"Technology",
-    title:"開源軟體如何降低開發成本",
-    description:"從 GitHub 到開源工具，了解個人開發者如何用低成本建立自己的數位產品。",
-    source:"Open Source", time:"示範資料"
-  },
-  {
-    id:5, category:"Finance",
-    title:"利率變化如何影響股票市場",
-    description:"了解利率、企業融資成本、消費需求與股票估值之間的關係。",
-    source:"Market Research", time:"示範資料"
-  },
-  {
-    id:6, category:"Finance",
-    title:"現金流比營業額更重要嗎？",
-    description:"從企業財務角度理解收入、利潤與現金流的差別。",
-    source:"Business Finance", time:"示範資料"
-  },
-  {
-    id:7, category:"Crypto",
-    title:"比特幣與機構資金的關係",
-    description:"研究機構參與、資金流向和市場流動性可能如何影響加密貨幣市場。",
-    source:"Crypto Research", time:"示範資料"
-  },
-  {
-    id:8, category:"Crypto",
-    title:"區塊鏈技術除了交易還能做什麼？",
-    description:"從智能合約、供應鏈追蹤到去中心化應用，探索區塊鏈的其他用途。",
-    source:"Blockchain", time:"示範資料"
-  },
-  {
-    id:9, category:"Business",
-    title:"小型企業如何建立自己的客戶來源",
-    description:"分析平台流量、自然搜尋、社群與直接客戶關係的優缺點。",
-    source:"Business Strategy", time:"示範資料"
-  },
-  {
-    id:10, category:"Business",
-    title:"低庫存商業模式的機會與風險",
-    description:"研究按訂單採購、預售和供應商直發模式的現金流與履約風險。",
-    source:"Business Research", time:"示範資料"
-  },
-  {
-    id:11, category:"Science",
-    title:"量子計算正在解決哪些問題？",
-    description:"用簡單方式了解量子位元、量子計算的潛力，以及目前面臨的技術限制。",
-    source:"Science Research", time:"示範資料"
-  },
-  {
-    id:12, category:"Science",
-    title:"太空探索的新技術",
-    description:"從可重複使用火箭到衛星技術，了解太空產業的發展方向。",
-    source:"Space Research", time:"示範資料"
-  },
-  {
-    id:13, category:"Psychology",
-    title:"為什麼資訊越多，反而越難做決定？",
-    description:"認識資訊過載、認知負荷和決策疲勞，理解大腦如何處理大量資訊。",
-    source:"Psychology Research", time:"示範資料"
-  },
-  {
-    id:14, category:"Psychology",
-    title:"人類為什麼容易相信確認自己想法的資訊？",
-    description:"了解確認偏誤如何影響投資、商業判斷和日常決策。",
-    source:"Behavioral Psychology", time:"示範資料"
+function formatDate(dateString) {
+  if (!dateString) return "Date unavailable";
+
+  const date = new Date(dateString);
+
+  if (isNaN(date.getTime())) return "Date unavailable";
+
+  return date.toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "short",
+    day: "numeric"
+  });
+}
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  })[char]);
+}
+
+function getRecentArticles(articles) {
+  const now = Date.now();
+  const sevenDays = 7 * 24 * 60 * 60 * 1000;
+
+  return articles.filter(article => {
+    const date = new Date(article.published).getTime();
+
+    return !isNaN(date) &&
+      date <= now &&
+      now - date <= sevenDays;
+  });
+}
+
+async function loadNews() {
+  const grid = document.getElementById("newsGrid");
+
+  try {
+    const response = await fetch("./data/articles.json");
+
+    if (!response.ok) {
+      throw new Error("Could not load articles.json");
+    }
+
+    const data = await response.json();
+
+    allArticles = getRecentArticles(data.articles || []);
+
+    document.getElementById("totalArticles").textContent =
+      allArticles.length;
+
+    document.getElementById("lastUpdated").textContent =
+      data.updated_at
+        ? formatDate(data.updated_at)
+        : "Unknown";
+
+    renderNews();
+
+  } catch (error) {
+    console.error(error);
+
+    grid.innerHTML = `
+      <div class="message">
+        Unable to load information.<br>
+        Please check whether data/articles.json exists.
+      </div>
+    `;
+
+    document.getElementById("resultCount").textContent =
+      "Loading failed";
   }
-];
-
-let selectedCategory = "All";
-let showSavedOnly = false;
-let saved = JSON.parse(localStorage.getItem("aif_saved") || "[]");
-
-const categoryBox = document.getElementById("categories");
-const articleList = document.getElementById("articleList");
-const searchInput = document.getElementById("searchInput");
-
-function renderCategories() {
-  categoryBox.innerHTML = categories.map(category => `
-    <button class="category ${selectedCategory === category ? "active" : ""}"
-      onclick="selectCategory('${category}')">${category}</button>
-  `).join("");
 }
 
 function selectCategory(category) {
-  selectedCategory = category;
-  showSavedOnly = false;
-  updateButtons();
-  renderCategories();
-  renderArticles();
+  currentCategory = category;
+  savedOnly = false;
+
+  document.getElementById("savedButton").classList.remove("active");
+  document.getElementById("allButton").classList.toggle(
+    "active",
+    category === "All"
+  );
+
+  document.querySelectorAll("#categories button").forEach(button => {
+    button.classList.toggle(
+      "active",
+      button.textContent === category
+    );
+  });
+
+  renderNews();
 }
 
-function updateButtons() {
-  document.getElementById("savedButton").classList.toggle("active",showSavedOnly);
-  document.getElementById("feedTitle").textContent =
-    showSavedOnly ? "My Collection" : "Latest Information";
+function showSaved() {
+  savedOnly = true;
+  currentCategory = "All";
+
+  document.getElementById("savedButton").classList.add("active");
+  document.getElementById("allButton").classList.remove("active");
+
+  document.querySelectorAll("#categories button").forEach(button => {
+    button.classList.remove("active");
+  });
+
+  renderNews();
 }
 
-function toggleSaved(id) {
-  if(saved.includes(id)) {
-    saved = saved.filter(item => item !== id);
+function toggleFavorite(link) {
+  if (savedArticles.has(link)) {
+    savedArticles.delete(link);
   } else {
-    saved.push(id);
+    savedArticles.add(link);
   }
-  localStorage.setItem("aif_saved",JSON.stringify(saved));
-  renderArticles();
+
+  localStorage.setItem(
+    "savedArticles",
+    JSON.stringify([...savedArticles])
+  );
+
+  renderNews();
 }
 
-function copyAnalysis(id) {
-  const article = articles.find(item => item.id === id);
-  const prompt = `請用繁體中文分析以下資訊。
+function renderNews() {
+  const grid = document.getElementById("newsGrid");
+  const search = document.getElementById("searchInput")
+    .value.toLowerCase().trim();
 
-文章分類：${article.category}
-文章標題：${article.title}
-文章內容：${article.description}
+  let filtered = allArticles.filter(article => {
+    const categoryMatch =
+      currentCategory === "All" ||
+      article.category === currentCategory;
 
-請按照以下格式回答：
-1. 一句話總結
-2. 三個最重要的事實
-3. 哪些是事實、觀點和推測？
-4. 對商業、科技或投資有什麼實際價值？
-5. 潛在風險和需要驗證的地方
-6. 我的下一步應該做什麼？
+    const savedMatch =
+      !savedOnly || savedArticles.has(article.link);
 
-請不要把未經證實的推測當成事實。`;
+    const searchText = [
+      article.title,
+      article.description,
+      article.source,
+      article.category
+    ].join(" ").toLowerCase();
 
-  navigator.clipboard.writeText(prompt).then(() => {
-    alert("AI 分析提示詞已複製！現在可以貼到 ChatGPT。");
-  }).catch(() => {
-    alert("複製功能未成功，請檢查瀏覽器權限。");
-  });
-}
-
-function renderArticles() {
-  const keyword = searchInput.value.trim().toLowerCase();
-
-  const filtered = articles.filter(article => {
-    const matchCategory =
-      selectedCategory === "All" || article.category === selectedCategory;
-    const matchSaved = !showSavedOnly || saved.includes(article.id);
-    const matchSearch =
-      article.title.toLowerCase().includes(keyword) ||
-      article.description.toLowerCase().includes(keyword) ||
-      article.category.toLowerCase().includes(keyword);
-
-    return matchCategory && matchSaved && matchSearch;
+    return categoryMatch &&
+      savedMatch &&
+      searchText.includes(search);
   });
 
-  document.getElementById("totalCount").textContent = articles.length;
-  document.getElementById("savedCount").textContent = saved.length;
+  document.getElementById("sectionTitle").textContent =
+    savedOnly
+      ? "Saved Articles"
+      : currentCategory === "All"
+        ? "Latest Information"
+        : currentCategory + " Information";
+
   document.getElementById("resultCount").textContent =
-    `找到 ${filtered.length} 篇文章`;
+    filtered.length + " articles";
 
-  if(filtered.length === 0) {
-    articleList.innerHTML = `<div class="empty">目前沒有符合條件的文章。<br>試試其他分類或關鍵字。</div>`;
+  if (filtered.length === 0) {
+    grid.innerHTML = `
+      <div class="message">
+        No matching articles found.
+      </div>
+    `;
     return;
   }
 
-  articleList.innerHTML = filtered.map(article => `
-    <article class="article">
-      <div class="article-top">
-        <span class="tag">${article.category}</span>
-        <small style="color:#9aa3b2">${article.time}</small>
-      </div>
-      <h3>${article.title}</h3>
-      <p>${article.description}</p>
-      <div class="article-bottom">
-        <small>${article.source}</small>
-        <div class="article-actions">
-          <button onclick="toggleSaved(${article.id})">
-            ${saved.includes(article.id) ? "★ 已收藏" : "☆ 收藏"}
-          </button>
-          <button onclick="copyAnalysis(${article.id})">🤖 AI 分析</button>
+  grid.innerHTML = filtered.map(article => {
+    const link = escapeHTML(article.link);
+    const title = escapeHTML(article.title);
+    const description = escapeHTML(article.description);
+    const source = escapeHTML(article.source);
+    const category = escapeHTML(article.category);
+    const date = formatDate(article.published);
+    const saved = savedArticles.has(article.link);
+
+    return `
+      <article class="news-card">
+        <div class="news-meta">
+          <span class="tag">${category}</span>
+          <span>${date}</span>
         </div>
-      </div>
-    </article>
-  `).join("");
+
+        <h3>${title}</h3>
+        <p>${description || "No description available."}</p>
+
+        <div class="card-bottom">
+          <span class="source">${source}</span>
+
+          <div class="card-actions">
+            <button
+              class="favorite ${saved ? "saved" : ""}"
+              onclick="toggleFavorite(${JSON.stringify(article.link).replace(/</g, '\\u003c')})"
+              title="Save article"
+            >${saved ? "★" : "☆"}</button>
+
+            <a
+              class="read-link"
+              href="${link}"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Read More ↗</a>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join("");
 }
 
-document.getElementById("savedButton").addEventListener("click",() => {
-  showSavedOnly = !showSavedOnly;
-  selectedCategory = "All";
-  updateButtons();
-  renderCategories();
-  renderArticles();
-});
+document.getElementById("searchInput")
+  .addEventListener("input", renderNews);
 
-document.getElementById("allButton").addEventListener("click",() => {
-  selectedCategory = "All";
-  showSavedOnly = false;
-  searchInput.value = "";
-  updateButtons();
-  renderCategories();
-  renderArticles();
-});
-
-searchInput.addEventListener("input",renderArticles);
-
-renderCategories();
-renderArticles();
+loadNews();
 </script>
 
 </body>
