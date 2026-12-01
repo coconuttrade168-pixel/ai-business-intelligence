@@ -1,373 +1,473 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Business Intelligence Center</title>
+<title>AI Information Filter</title>
 <style>
 :root {
-  --bg: #0b1120;
-  --panel: #131d30;
-  --panel2: #19253a;
-  --border: #26344b;
-  --text: #e8eef8;
-  --muted: #8b9bb2;
-  --blue: #5794f7;
-  --green: #42c99a;
+  --bg:#f5f7fb;
+  --panel:#ffffff;
+  --text:#172033;
+  --muted:#7b8496;
+  --line:#e8ebf1;
+  --blue:#3568e8;
 }
-* { box-sizing: border-box; }
+* { box-sizing:border-box; }
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: var(--bg);
-  color: var(--text);
+  margin:0;
+  font-family:Arial,"Microsoft JhengHei",sans-serif;
+  background:var(--bg);
+  color:var(--text);
 }
-.layout { display: flex; min-height: 100vh; }
-.sidebar {
-  width: 245px;
-  background: #0e1728;
-  border-right: 1px solid var(--border);
-  padding: 28px 18px;
-  flex-shrink: 0;
+header {
+  background:#111c30;
+  color:white;
+  padding:24px 6%;
 }
-.brand { font-size: 19px; font-weight: bold; line-height: 1.5; }
-.brand span { color: var(--blue); }
-.brand small {
-  display: block;
-  color: var(--muted);
-  font-size: 10px;
-  letter-spacing: 2px;
-  margin-top: 5px;
+.header-inner {
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
 }
-.nav-title {
-  font-size: 10px;
-  color: var(--muted);
-  margin: 38px 10px 12px;
-  letter-spacing: 1.5px;
-}
-.nav-item {
-  display: block;
-  width: 100%;
-  text-align: left;
-  padding: 13px 12px;
-  margin: 5px 0;
-  border: 0;
-  border-radius: 8px;
-  background: transparent;
-  color: #aab8cc;
-  cursor: pointer;
-  font-size: 13px;
-}
-.nav-item:hover, .nav-item.active {
-  background: #1b2d49;
-  color: white;
-}
-.nav-item.active { border-left: 3px solid var(--blue); }
-.sidebar-bottom {
-  margin-top: 65px;
-  padding: 14px;
-  background: var(--panel);
-  border-radius: 10px;
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.8;
-}
-.main { flex: 1; min-width: 0; }
-.topbar {
-  height: 75px;
-  border-bottom: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 35px;
-}
-.topbar span { color: var(--muted); font-size: 12px; }
-.content { padding: 35px; max-width: 1250px; margin: auto; }
-h1 { font-size: 27px; margin: 0 0 10px; }
-.subtitle { color: var(--muted); font-size: 13px; }
+.brand { font-size:19px; font-weight:700; }
+.brand span { color:#83b5ff; }
+.header-note { font-size:12px; color:#b8c5d9; }
+main { max-width:1200px; margin:30px auto; padding:0 20px; }
 .welcome {
-  margin-top: 28px;
-  padding: 30px;
-  border: 1px solid #29466c;
-  border-radius: 14px;
-  background: linear-gradient(120deg,#172e4d,#162137);
+  background:linear-gradient(120deg,#243d69,#3568a8);
+  color:white;
+  padding:30px;
+  border-radius:16px;
+  margin-bottom:24px;
 }
-.welcome h2 { font-size: 22px; margin: 0 0 12px; }
-.welcome p {
-  color: #a9b9ce;
-  font-size: 13px;
-  line-height: 1.8;
-  max-width: 650px;
+.welcome h1 { margin:0 0 10px; font-size:28px; }
+.welcome p { margin:0; color:#dce8fa; line-height:1.7; }
+.stats {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  margin-top:24px;
 }
-.primary {
-  background: var(--blue);
-  color: white;
-  border: 0;
-  border-radius: 7px;
-  padding: 11px 18px;
-  cursor: pointer;
-  font-weight: bold;
-  margin-top: 10px;
+.stat {
+  background:rgba(255,255,255,.12);
+  padding:14px;
+  border-radius:10px;
 }
-.primary:hover { opacity: .85; }
+.stat strong { display:block; font-size:25px; margin-bottom:5px; }
+.stat small { color:#dce8fa; }
 .section-title {
-  margin: 35px 0 18px;
-  font-size: 16px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin:26px 0 14px;
 }
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2,minmax(0,1fr));
-  gap: 16px;
+.section-title h2 { font-size:18px; margin:0; }
+.section-title small { color:var(--muted); }
+.categories {
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
 }
-.module {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 22px;
-  cursor: pointer;
-  transition: .2s;
+.category {
+  border:1px solid var(--line);
+  background:white;
+  color:#465168;
+  border-radius:20px;
+  padding:9px 15px;
+  cursor:pointer;
+  font-size:13px;
 }
-.module:hover {
-  border-color: var(--blue);
-  transform: translateY(-2px);
+.category.active {
+  background:var(--blue);
+  color:white;
+  border-color:var(--blue);
 }
-.module-icon { font-size: 25px; margin-bottom: 17px; }
-.module h3 { margin: 0 0 10px; font-size: 15px; }
-.module p {
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.7;
-  min-height: 40px;
+.toolbar {
+  display:flex;
+  gap:10px;
+  margin:18px 0;
 }
-.module a {
-  color: var(--blue);
-  font-size: 12px;
-  font-weight: bold;
+input {
+  flex:1;
+  min-width:0;
+  padding:12px 14px;
+  border:1px solid var(--line);
+  border-radius:9px;
+  font-size:14px;
+  outline:none;
 }
-.status {
-  display: inline-block;
-  font-size: 10px;
-  color: var(--green);
-  background: #14352f;
-  padding: 5px 9px;
-  border-radius: 20px;
-  margin-top: 10px;
+input:focus { border-color:var(--blue); }
+.action {
+  border:1px solid var(--line);
+  background:white;
+  border-radius:9px;
+  padding:10px 14px;
+  cursor:pointer;
+  color:#465168;
 }
-.info {
-  margin-top: 30px;
-  padding: 18px;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.8;
+.action.active {
+  background:#eaf0ff;
+  color:var(--blue);
+  border-color:#cbd8ff;
 }
-.page { display: none; }
-.page.active { display: block; }
-.module-page {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 25px;
-  margin-top: 25px;
+.article-list {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
 }
-.module-page p { color: var(--muted); line-height: 1.8; font-size: 13px; }
-@media(max-width:700px) {
-  .sidebar { width: 70px; padding: 20px 8px; }
-  .brand { font-size: 10px; }
-  .brand small, .nav-title, .nav-item span, .sidebar-bottom { display: none; }
-  .nav-item { text-align: center; font-size: 19px; padding: 13px 2px; }
-  .topbar { padding: 0 15px; }
-  .content { padding: 22px 15px; }
-  .grid { grid-template-columns: 1fr; }
-  .welcome { padding: 22px; }
+.article {
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:19px;
+  display:flex;
+  flex-direction:column;
+  min-height:205px;
+}
+.article-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+}
+.tag {
+  font-size:11px;
+  padding:5px 9px;
+  border-radius:20px;
+  background:#edf2ff;
+  color:#3568e8;
+}
+.article h3 { font-size:16px; line-height:1.5; margin:13px 0 8px; }
+.article p { font-size:13px; color:#687286; line-height:1.7; margin:0 0 15px; }
+.article-bottom {
+  margin-top:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+}
+.article-bottom small { color:var(--muted); }
+.article-actions { display:flex; gap:7px; }
+.article-actions button {
+  border:1px solid var(--line);
+  background:white;
+  padding:7px 9px;
+  border-radius:7px;
+  cursor:pointer;
+  font-size:12px;
+}
+.article-actions button:hover { background:#f0f4ff; }
+.empty {
+  grid-column:1/-1;
+  text-align:center;
+  padding:45px 15px;
+  color:var(--muted);
+  background:white;
+  border-radius:12px;
+}
+footer {
+  text-align:center;
+  color:var(--muted);
+  font-size:12px;
+  padding:35px 15px;
+}
+@media(max-width:650px) {
+  .article-list { grid-template-columns:1fr; }
+  .stats { grid-template-columns:1fr 1fr; }
+  .header-inner { align-items:flex-start; flex-direction:column; }
+  .welcome { padding:22px; }
+  .welcome h1 { font-size:23px; }
+  .toolbar { flex-wrap:wrap; }
+  .toolbar input { flex-basis:100%; }
 }
 </style>
 </head>
 <body>
 
-<div class="layout">
+<header>
+  <div class="header-inner">
+    <div class="brand">🧠 AI <span>Information Filter</span></div>
+    <div class="header-note">PERSONAL INTELLIGENCE DASHBOARD · V1.0</div>
+  </div>
+</header>
 
-<aside class="sidebar">
-  <div class="brand">
-    AI <span>INTELLIGENCE</span>
-    <small>BUSINESS CENTER</small>
+<main>
+  <section class="welcome">
+    <h1>Your Daily Intelligence</h1>
+    <p>Less noise. More useful information.<br>
+    集中資訊、過濾雜訊，找出真正值得關注的內容。</p>
+    <div class="stats">
+      <div class="stat">
+        <strong id="totalCount">0</strong>
+        <small>Available Articles</small>
+      </div>
+      <div class="stat">
+        <strong>7</strong>
+        <small>Topics Tracking</small>
+      </div>
+      <div class="stat">
+        <strong id="savedCount">0</strong>
+        <small>My Collection</small>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-title">
+    <h2>Information Categories</h2>
+    <small>選擇你想查看的資訊</small>
   </div>
 
-  <div class="nav-title">MAIN MENU</div>
+  <div class="categories" id="categories"></div>
 
-  <button class="nav-item active" onclick="showPage('dashboard',this)">
-    🏠 <span>Dashboard</span>
-  </button>
-  <button class="nav-item" onclick="showPage('supplier',this)">
-    📦 <span>Supplier Intelligence</span>
-  </button>
-  <button class="nav-item" onclick="showPage('product',this)">
-    📊 <span>Product Intelligence</span>
-  </button>
-  <button class="nav-item" onclick="showPage('customer',this)">
-    👥 <span>Customer Intelligence</span>
-  </button>
-  <button class="nav-item" onclick="showPage('market',this)">
-    🌎 <span>Market Intelligence</span>
-  </button>
-
-  <div class="sidebar-bottom">
-    SYSTEM VERSION<br>
-    Version 1.0.0<br>
-    <span style="color:#42c99a">● System Ready</span>
+  <div class="section-title">
+    <h2 id="feedTitle">Latest Information</h2>
+    <small id="resultCount"></small>
   </div>
-</aside>
 
-<main class="main">
-  <header class="topbar">
-    <strong>Business Intelligence Center</strong>
-    <span id="date"></span>
-  </header>
-
-  <div class="content">
-
-    <section class="page active" id="dashboard">
-      <h1>Dashboard</h1>
-      <div class="subtitle">Your business intelligence workspace.</div>
-
-      <div class="welcome">
-        <h2>Welcome to your Intelligence Center.</h2>
-        <p>
-          Analyze business opportunities, evaluate products,
-          compare suppliers and make smarter business decisions.
-          Everything starts here.
-        </p>
-        <button class="primary" onclick="showPage('supplier')">
-          Start New Analysis →
-        </button>
-      </div>
-
-      <h2 class="section-title">Intelligence Modules</h2>
-
-      <div class="grid">
-        <div class="module" onclick="showPage('supplier')">
-          <div class="module-icon">📦</div>
-          <h3>Supplier Intelligence</h3>
-          <p>Compare supplier quotations, costs, MOQ and delivery times.</p>
-          <a>Explore Module →</a><br>
-          <span class="status">● Ready for development</span>
-        </div>
-
-        <div class="module" onclick="showPage('product')">
-          <div class="module-icon">📊</div>
-          <h3>Product Intelligence</h3>
-          <p>Evaluate product profitability, costs and business potential.</p>
-          <a>Explore Module →</a><br>
-          <span class="status">● Ready for development</span>
-        </div>
-
-        <div class="module" onclick="showPage('customer')">
-          <div class="module-icon">👥</div>
-          <h3>Customer Intelligence</h3>
-          <p>Organize customer inquiries and generate business responses.</p>
-          <a>Explore Module →</a><br>
-          <span class="status">● Ready for development</span>
-        </div>
-
-        <div class="module" onclick="showPage('market')">
-          <div class="module-icon">🌎</div>
-          <h3>Market Intelligence</h3>
-          <p>Track market developments and discover business opportunities.</p>
-          <a>Explore Module →</a><br>
-          <span class="status">● Ready for development</span>
-        </div>
-      </div>
-
-      <div class="info">
-        <strong style="color:#e8eef8">About this system</strong><br>
-        This platform is designed to support business research,
-        analysis and decision-making. More intelligent tools
-        will be added as the project develops.
-      </div>
-    </section>
-
-    <section class="page" id="supplier">
-      <h1>Supplier Intelligence</h1>
-      <div class="subtitle">Supplier research and quotation analysis.</div>
-      <div class="module-page">
-        <h3>📦 Supplier Analysis</h3>
-        <p>Compare supplier prices, minimum order quantities,
-        shipping costs and delivery times.</p>
-        <span class="status">Coming in Development Phase 2</span>
-      </div>
-    </section>
-
-    <section class="page" id="product">
-      <h1>Product Intelligence</h1>
-      <div class="subtitle">Product profitability and evaluation.</div>
-      <div class="module-page">
-        <h3>📊 Product Analysis</h3>
-        <p>Evaluate product costs, selling prices, expenses
-        and estimated profit margins.</p>
-        <span class="status">Coming in Development Phase 2</span>
-      </div>
-    </section>
-
-    <section class="page" id="customer">
-      <h1>Customer Intelligence</h1>
-      <div class="subtitle">Customer information and sales support.</div>
-      <div class="module-page">
-        <h3>👥 Customer Analysis</h3>
-        <p>Organize customer inquiries, understand requirements
-        and prepare professional business responses.</p>
-        <span class="status">Coming in Development Phase 2</span>
-      </div>
-    </section>
-
-    <section class="page" id="market">
-      <h1>Market Intelligence</h1>
-      <div class="subtitle">Market research and opportunity discovery.</div>
-      <div class="module-page">
-        <h3>🌎 Market Research</h3>
-        <p>Collect industry information, identify trends
-        and explore new business opportunities.</p>
-        <span class="status">Coming in Development Phase 2</span>
-      </div>
-    </section>
-
+  <div class="toolbar">
+    <input id="searchInput" type="search" placeholder="搜尋文章標題或內容...">
+    <button class="action" id="savedButton">⭐ My Collection</button>
+    <button class="action" id="allButton">全部文章</button>
   </div>
+
+  <div class="article-list" id="articleList"></div>
 </main>
-</div>
+
+<footer>
+  AI Information Filter · Personal Research Dashboard<br>
+  Version 1.0 · Sample information for demonstration
+</footer>
 
 <script>
-function showPage(pageId, button) {
-  document.querySelectorAll('.page').forEach(page => {
-    page.classList.remove('active');
-  });
+const categories = [
+  "All","AI","Technology","Finance","Crypto",
+  "Business","Science","Psychology"
+];
 
-  document.getElementById(pageId).classList.add('active');
-
-  document.querySelectorAll('.nav-item').forEach(item => {
-    item.classList.remove('active');
-  });
-
-  if (button) {
-    button.classList.add('active');
-  } else {
-    document.querySelectorAll('.nav-item').forEach(item => {
-      if (item.getAttribute('onclick').includes(pageId)) {
-        item.classList.add('active');
-      }
-    });
+const articles = [
+  {
+    id:1, category:"AI",
+    title:"AI Agents 正在改變自動化工作流程",
+    description:"探索 AI Agent 如何執行多步驟任務、自動整理資料，以及協助個人和企業提高效率。",
+    source:"AI Research", time:"示範資料"
+  },
+  {
+    id:2, category:"AI",
+    title:"小型 AI 模型的發展與應用",
+    description:"本地運行 AI 模型有什麼優勢？從成本、隱私到硬體需求，了解技術發展方向。",
+    source:"AI Technology", time:"示範資料"
+  },
+  {
+    id:3, category:"Technology",
+    title:"個人 AI 電腦的未來",
+    description:"AI PC、NPU 和本地模型可能如何改變一般人的電腦使用方式？",
+    source:"Technology", time:"示範資料"
+  },
+  {
+    id:4, category:"Technology",
+    title:"開源軟體如何降低開發成本",
+    description:"從 GitHub 到開源工具，了解個人開發者如何用低成本建立自己的數位產品。",
+    source:"Open Source", time:"示範資料"
+  },
+  {
+    id:5, category:"Finance",
+    title:"利率變化如何影響股票市場",
+    description:"了解利率、企業融資成本、消費需求與股票估值之間的關係。",
+    source:"Market Research", time:"示範資料"
+  },
+  {
+    id:6, category:"Finance",
+    title:"現金流比營業額更重要嗎？",
+    description:"從企業財務角度理解收入、利潤與現金流的差別。",
+    source:"Business Finance", time:"示範資料"
+  },
+  {
+    id:7, category:"Crypto",
+    title:"比特幣與機構資金的關係",
+    description:"研究機構參與、資金流向和市場流動性可能如何影響加密貨幣市場。",
+    source:"Crypto Research", time:"示範資料"
+  },
+  {
+    id:8, category:"Crypto",
+    title:"區塊鏈技術除了交易還能做什麼？",
+    description:"從智能合約、供應鏈追蹤到去中心化應用，探索區塊鏈的其他用途。",
+    source:"Blockchain", time:"示範資料"
+  },
+  {
+    id:9, category:"Business",
+    title:"小型企業如何建立自己的客戶來源",
+    description:"分析平台流量、自然搜尋、社群與直接客戶關係的優缺點。",
+    source:"Business Strategy", time:"示範資料"
+  },
+  {
+    id:10, category:"Business",
+    title:"低庫存商業模式的機會與風險",
+    description:"研究按訂單採購、預售和供應商直發模式的現金流與履約風險。",
+    source:"Business Research", time:"示範資料"
+  },
+  {
+    id:11, category:"Science",
+    title:"量子計算正在解決哪些問題？",
+    description:"用簡單方式了解量子位元、量子計算的潛力，以及目前面臨的技術限制。",
+    source:"Science Research", time:"示範資料"
+  },
+  {
+    id:12, category:"Science",
+    title:"太空探索的新技術",
+    description:"從可重複使用火箭到衛星技術，了解太空產業的發展方向。",
+    source:"Space Research", time:"示範資料"
+  },
+  {
+    id:13, category:"Psychology",
+    title:"為什麼資訊越多，反而越難做決定？",
+    description:"認識資訊過載、認知負荷和決策疲勞，理解大腦如何處理大量資訊。",
+    source:"Psychology Research", time:"示範資料"
+  },
+  {
+    id:14, category:"Psychology",
+    title:"人類為什麼容易相信確認自己想法的資訊？",
+    description:"了解確認偏誤如何影響投資、商業判斷和日常決策。",
+    source:"Behavioral Psychology", time:"示範資料"
   }
+];
 
-  window.scrollTo(0,0);
+let selectedCategory = "All";
+let showSavedOnly = false;
+let saved = JSON.parse(localStorage.getItem("aif_saved") || "[]");
+
+const categoryBox = document.getElementById("categories");
+const articleList = document.getElementById("articleList");
+const searchInput = document.getElementById("searchInput");
+
+function renderCategories() {
+  categoryBox.innerHTML = categories.map(category => `
+    <button class="category ${selectedCategory === category ? "active" : ""}"
+      onclick="selectCategory('${category}')">${category}</button>
+  `).join("");
 }
 
-document.getElementById('date').textContent =
-  new Date().toLocaleDateString('en-US', {
-    weekday: 'short',
-    year: 'numeric',
-    month: 'short',
-    day: 'numeric'
+function selectCategory(category) {
+  selectedCategory = category;
+  showSavedOnly = false;
+  updateButtons();
+  renderCategories();
+  renderArticles();
+}
+
+function updateButtons() {
+  document.getElementById("savedButton").classList.toggle("active",showSavedOnly);
+  document.getElementById("feedTitle").textContent =
+    showSavedOnly ? "My Collection" : "Latest Information";
+}
+
+function toggleSaved(id) {
+  if(saved.includes(id)) {
+    saved = saved.filter(item => item !== id);
+  } else {
+    saved.push(id);
+  }
+  localStorage.setItem("aif_saved",JSON.stringify(saved));
+  renderArticles();
+}
+
+function copyAnalysis(id) {
+  const article = articles.find(item => item.id === id);
+  const prompt = `請用繁體中文分析以下資訊。
+
+文章分類：${article.category}
+文章標題：${article.title}
+文章內容：${article.description}
+
+請按照以下格式回答：
+1. 一句話總結
+2. 三個最重要的事實
+3. 哪些是事實、觀點和推測？
+4. 對商業、科技或投資有什麼實際價值？
+5. 潛在風險和需要驗證的地方
+6. 我的下一步應該做什麼？
+
+請不要把未經證實的推測當成事實。`;
+
+  navigator.clipboard.writeText(prompt).then(() => {
+    alert("AI 分析提示詞已複製！現在可以貼到 ChatGPT。");
+  }).catch(() => {
+    alert("複製功能未成功，請檢查瀏覽器權限。");
   });
+}
+
+function renderArticles() {
+  const keyword = searchInput.value.trim().toLowerCase();
+
+  const filtered = articles.filter(article => {
+    const matchCategory =
+      selectedCategory === "All" || article.category === selectedCategory;
+    const matchSaved = !showSavedOnly || saved.includes(article.id);
+    const matchSearch =
+      article.title.toLowerCase().includes(keyword) ||
+      article.description.toLowerCase().includes(keyword) ||
+      article.category.toLowerCase().includes(keyword);
+
+    return matchCategory && matchSaved && matchSearch;
+  });
+
+  document.getElementById("totalCount").textContent = articles.length;
+  document.getElementById("savedCount").textContent = saved.length;
+  document.getElementById("resultCount").textContent =
+    `找到 ${filtered.length} 篇文章`;
+
+  if(filtered.length === 0) {
+    articleList.innerHTML = `<div class="empty">目前沒有符合條件的文章。<br>試試其他分類或關鍵字。</div>`;
+    return;
+  }
+
+  articleList.innerHTML = filtered.map(article => `
+    <article class="article">
+      <div class="article-top">
+        <span class="tag">${article.category}</span>
+        <small style="color:#9aa3b2">${article.time}</small>
+      </div>
+      <h3>${article.title}</h3>
+      <p>${article.description}</p>
+      <div class="article-bottom">
+        <small>${article.source}</small>
+        <div class="article-actions">
+          <button onclick="toggleSaved(${article.id})">
+            ${saved.includes(article.id) ? "★ 已收藏" : "☆ 收藏"}
+          </button>
+          <button onclick="copyAnalysis(${article.id})">🤖 AI 分析</button>
+        </div>
+      </div>
+    </article>
+  `).join("");
+}
+
+document.getElementById("savedButton").addEventListener("click",() => {
+  showSavedOnly = !showSavedOnly;
+  selectedCategory = "All";
+  updateButtons();
+  renderCategories();
+  renderArticles();
+});
+
+document.getElementById("allButton").addEventListener("click",() => {
+  selectedCategory = "All";
+  showSavedOnly = false;
+  searchInput.value = "";
+  updateButtons();
+  renderCategories();
+  renderArticles();
+});
+
+searchInput.addEventListener("input",renderArticles);
+
+renderCategories();
+renderArticles();
 </script>
 
 </body>
