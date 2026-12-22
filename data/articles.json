@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T13:32:02.419070+00:00",
-  "total": 75,
+  "updated_at": "2026-12-22T22:45:33.531482+00:00",
+  "total": 105,
   "categories": [
     "AI",
     "Technology",
@@ -12,26 +12,40 @@
   ],
   "articles": [
     {
-      "title": "Can Bitcoin Protect Its Holders From Quantum Attacks Without a Hard Fork? - 24/7 Wall St.",
-      "description": "Can Bitcoin Protect Its Holders From Quantum Attacks Without a Hard Fork? 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObU1HdFFEdGRWTVM0RzUtU3NvanI0V3BwekMwb0FpVko3RVljT2hqSzlNTkxXanc4NUtIVUxwMzRBdFJkODd1MjNkckh1a2FKRHBQcEhQTEdqZExBRDg1UDJteFFoUkE4Z0ozR0RzdW95eEtMUlhSNlliWV9kQTVJb01BUmlNRk5JVzhDNURXSzgxaWxDUmNDMWlBRzV5RFkyRElJdWlmbU9jbkV1bzBSMDhqZTNlLUZCeHRTaUp3c1RGN1NOWTh2MXFVbw?oc=5",
-      "source": "24/7 Wall St.",
-      "category": "Crypto",
-      "published": "2026-12-22T12:23:00+00:00",
-      "score": 44,
+      "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Motley Fool",
+      "description": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDJPR2Y4NFNjVVBNYTIxRVBWdW4zODBVVUFHUnFhZ1h4cEZCbHVwUThnQWZ5SEpnTnd0RDZ5VE9vVVpONW1DQWN4MTFwbmVoNEJYMXlsTGNMYWxaZm8yQ1p2R0N5MzdTOW5XSnQtOVdGcjJKNE5URkoyTlFHaGI2R3lCYURqYVkyRlU4TGlCTXRSQUNjXzgyTXpXVVFpdjlZWUo0ZWJ1UjVaVl9sUkk1YTZFWmEzdURVb1BZTnY0Wkp4VWw2LXlSaTNFVDQtUQ?oc=5",
+      "source": "The Motley Fool",
+      "category": "AI",
+      "published": "2026-12-22T20:30:02+00:00",
+      "score": 40,
       "importance_level": "medium",
       "score_reasons": [
-        "標題命中：Bitcoin",
+        "標題命中：artificial intelligence",
         "最近 6 小時發布"
       ]
     },
     {
-      "title": "As AI makes hacking faster and easier, experts urge banks to patch vulnerabilities at machine speed - DW.com",
-      "description": "As AI makes hacking faster and easier, experts urge banks to patch vulnerabilities at machine speed DW.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnlSaGRkTDY3UkRCNUJHbnRxcXJCSFpSWGtNYjUzaVR5MDNFcU9QTVhzTW8xbUVubnZxM3lIdlI0aWlNbC04YzZXU19yN2stbWp5X2JwcUV4NUNDSDFlZWlkZ1RvT1hVRTNnRUJjaTB5UnpxY2QtNkM0b2s1d3daUHMwZ0pwWHR6VlFHd3NTWDNmMWxk0gGUAUFVX3lxTE1Xcm1YU1BpaXA4aTdYcXlyTi1Ia3NMVkhUdjZLZHZIbGFIM1UtTC04ampSa1NGT0w1THVFV0xndDZwcENlYVBHOUFpS2JvWTVPbFlmNG1BelBPbDhwQ3FDWTFhdzFSQzdvSm9wX2tPS1dXQkFNbXhnRDNXZVhPOUV0OGhSTmtyVUlrQlNWcWZ6aHpydGY?oc=5",
-      "source": "DW.com",
+      "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review - Breaking Defense",
+      "description": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review Breaking Defense",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWdTUlpQQzI5Y19GUXJtN2Q0UnpoZ29jR3FwNHlaa3ZJLXc3NTNqTWZyN2NScHFWN2JnTTdEalk5OEwxeDNxbmppdHRVNUlrOVJES1NGSTUyWWNYS1dyNmIyTEJiZmFsY0Y4XzdYQldQV3BwVllZTVhXOFEwc2N2Y1czSU5BeThaSTcxOG9YenJEd2NLc3F6a0F6cEY3a2FVcmFleE1OQU8?oc=5",
+      "source": "Breaking Defense",
       "category": "AI",
-      "published": "2026-12-22T12:10:32+00:00",
+      "published": "2026-12-22T20:03:02+00:00",
+      "score": 38,
+      "importance_level": "low",
+      "score_reasons": [
+        "重要事件：breaking",
+        "最近 6 小時發布"
+      ]
+    },
+    {
+      "title": "As AI makes hacking faster and easier, experts urge banks to patch vulnerabilities at machine speed - dw.com",
+      "description": "As AI makes hacking faster and easier, experts urge banks to patch vulnerabilities at machine speed dw.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjJINjBpUk9rb2JFYkVoaFlOaGVzQ2RyS2lkdjFIUURZU0RlVGlCZzNKWEFicVlGLTBycTd5V2E0T043VmF5T2hMQWNDOUo5REFSZVFVQTA0SU93UHhKRjVkSlNHRzBlczNMQnE3X3NoS3JUTjNEckxDMnR2QmxpdmphZG1UUU3SAYcBQVVfeXFMTTJFZHRQSTl0d3N0d09jT1RsMnUzZkdOZS12T2ZHUGZNeEUwRXdvQ3U1clZ0VENYSm4xZHhfaDlQb20wU3ZhLU96eGhLYnYzRVhZMHdaU1VoeWpMUDNvZFFtZGtHb1VyLXNpMkZrUTczWkFKRDAyeG8tRnVYRkxDUXJLeFhaMlp3?oc=5",
+      "source": "dw.com",
+      "category": "AI",
+      "published": "2026-12-22T19:30:34+00:00",
       "score": 37,
       "importance_level": "low",
       "score_reasons": [
@@ -40,25 +54,12 @@
       ]
     },
     {
-      "title": "Investors are bullish on artificial-intelligence returns — even as 73% think spending peaks in two years - MarketWatch",
-      "description": "Investors are bullish on artificial-intelligence returns — even as 73% think spending peaks in two years MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX3dERVhCb29NTHE3QkhoV1VJc0k4azJLeUVtU25UZ2xLZlRjMFpaZXRnMVhNalVnQm5hdmRMbUtXWEVnRG1seVVLbDNXSFVIVjhGODY0QmdMdXFtZUtSRC1DdHdTYU0zUFJvcnpaVThKREdfSW9sTlNPeXhyN0pXZHFfeVBCd0Nkd3pURk9LSEp4Rkkta3h2aUVMbGFGZ0pObkZObWR2NGJTTk81aTJUWUpYS1BxdE9OdDlvN2ZERTd2MF95c0Z1UjE2cVVGLWpaZE5nbmNCMjR6SndM?oc=5",
-      "source": "MarketWatch",
+      "title": "artificial intelligence glasses AI glasses - Florida Politics",
+      "description": "artificial intelligence glasses AI glasses Florida Politics",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNnJSWTNkVk9hVFRSZlVUX3JyYk1tOTZ6NTlGS19PbHVFTXhpZ3JBSU1FYjNBeDZUdGczVERHem9SWFZDWHFEdzV1NUpxNklzd00zdmE3V1B0T3pURzFsZFpjM2Vkck5wR1hZQW9TZTM2NjJhRFViaG1WbXk4Q0VhNDkzdUpIQUxSLWp2dFdYT29lX2dWa2U0OTBrZVRISGd6RXVUUVVZalhqUUxrV3ZvcDlaNGhfTGxSdWdXZ1ZsZ1Iyb2lsZWp0aDFvTFF1eHBteXctdkRBUHByOG1KUDNfcUo2TS1KWmdLT2RkZ3JLSU13ckN0YWlaWTNpRnU5TWlld3B2QUhPV25kR0V5eWZRME0zOV8?oc=5",
+      "source": "Florida Politics",
       "category": "AI",
-      "published": "2026-12-22T12:10:00+00:00",
-      "score": 30,
-      "importance_level": "low",
-      "score_reasons": [
-        "最近 6 小時發布"
-      ]
-    },
-    {
-      "title": "The Best Artificial Intelligence (AI) Stock Under $50 to Buy Before 2027 - Yahoo Finance",
-      "description": "The Best Artificial Intelligence (AI) Stock Under $50 to Buy Before 2027 Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjNraWJyV0VyM0t1VFFwRlBrak05ak9tZ0pSZk1qN0NpSHVmNDl3R29rTEUyU293SG9EazZqdlhMNGhpNF9mc09zWTlFRUZsUzRMVDF6cHFiLTdDWkN1MHhkaFg5TEFsT0lpOE9oV2h2RXVvRGV4MkxfeUR3bmJDWWNJczF1aWFyMl92bzVIR2lQM1VOU1hYSXAzOWhFNWpMWElV?oc=5",
-      "source": "Yahoo Finance",
-      "category": "AI",
-      "published": "2026-12-22T11:50:02+00:00",
+      "published": "2026-12-22T18:39:45+00:00",
       "score": 40,
       "importance_level": "medium",
       "score_reasons": [
@@ -67,38 +68,12 @@
       ]
     },
     {
-      "title": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right. - Nasdaq",
-      "description": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right. Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2gzOU1WZGNKRUtIWDlGd1ZqczNUdUM4dWVfMkg3NjFjVkFZMGtqQ21JZ3FIczRKdjdCY29qNW9HX0oyTm9yR0FROWF5enBsaGlBMVdCOV91UV9QUmROeGRFdmtTVnI4SVREa090aHVjU0hSRjhjaTZCUVU4Z2VPcWNObkFGR2txb2FvUW5EaFQ3VE1paTVmRjVpajg5VjYzZjBGaHNySy11a1BPUDJV?oc=5",
-      "source": "Nasdaq",
-      "category": "Crypto",
-      "published": "2026-12-22T11:26:00+00:00",
-      "score": 30,
-      "importance_level": "low",
-      "score_reasons": [
-        "最近 6 小時發布"
-      ]
-    },
-    {
-      "title": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right. - The Motley Fool",
-      "description": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right. The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3VLbEVHOFhLZHdpQ1UtMnczYjFqYnZLeWNXc3NDZU9ad3dSdnFXU29sUEdBZjllMmpGb21FRTRiNGxVMUpGVTVzUTl0bzlPSV9tOW96ZTA5RHFGbU05VzcyMGNlbHlYNlEwZUU1NDRPLWZkSndyX0RaSktpQWxrTTNQcE1BXzh6alM2UnRabkJWRzRiOVliSDV5RTQ4WWNsYzRaNmc2Z3RqUG1oaGVrYmNIOXVnZjdYY1F6WEN1QjNwTGpYSVFCR2Jmc05RVDE4?oc=5",
-      "source": "The Motley Fool",
-      "category": "Crypto",
-      "published": "2026-12-22T11:06:01+00:00",
-      "score": 30,
-      "importance_level": "low",
-      "score_reasons": [
-        "最近 6 小時發布"
-      ]
-    },
-    {
-      "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now - Nasdaq",
-      "description": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPalowZXdvVEE1NHIyLUdmdDdwM3d2NWtpMjhFMmowU01Mam5va3BWa3ByMDc3a2NVWXQ3Y3pIdTNXMFVsbmJ3OUhhUkNMNk1CVW1qd20wZ243aGRQaG8ycEpYZ1VSazZnZVRjS2tmdDBhQW5wNmJyQ2RwbGtLb29xWGw0R01yYlJ2ZE1OQWFyd0U3NXAxRkphd094dk1QTlludTVRcXhkLUd5WFk?oc=5",
-      "source": "Nasdaq",
+      "title": "U.S. Government Cybersecurity Agencies Urge Accelerated Transition to Post-Quantum Cryptography Amid Advances in Artificial Intelligence - Inside Privacy",
+      "description": "U.S. Government Cybersecurity Agencies Urge Accelerated Transition to Post-Quantum Cryptography Amid Advances in Artificial Intelligence Inside Privacy",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRFU4dERIQ2t1WjB2OHQ3YlAzbk80bnJMeHM0X2JBU0lXLUYxZmVQQnpyMEVTMDhDLUlqOUxTUFlVZEdOckVmcWFFTXU1S2w5cFBvU1NrR1VTREE3czN0WjhqWk0tMzh4eWtraFBpVGQ3X043LWhSU0pfOVFBYmY2QzNybHA0Q1ZCYkxTUVVJODJsSmJPSHZUaUhWczZmMmRSRW5mMmNNbW02b2FsN2RyakZCbmY4R1pMR1lYQ2Y3NDdWUmxoa2ZrdlRvejhHMXlQWXpNU1FfTzhhXzNsM2tfa1ZvaXVtS0M0d2NJaXpScmd0WEJ4Y2FBWnJwVTAwRHJGY1JyM2RtQmdjMW0tQXpV?oc=5",
+      "source": "Inside Privacy",
       "category": "AI",
-      "published": "2026-12-22T10:11:00+00:00",
+      "published": "2026-12-22T18:35:01+00:00",
       "score": 40,
       "importance_level": "medium",
       "score_reasons": [
@@ -107,25 +82,26 @@
       ]
     },
     {
-      "title": "The AI rush is over - CIO",
-      "description": "The AI rush is over CIO",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xQXlQWXNoMHN3UU9zWHlJdm1CeERad2RyQV9sV0VXTE5ZZGFadlVqbEU4SldGNkVSVVM0a1Q3VEZ0S1Ztb1M4OHloYWE3eVJxdlhFQ0N1Q2VXYWxEZjRtMTFzNWFZRDg2cjMwZQ?oc=5",
-      "source": "CIO",
-      "category": "AI",
-      "published": "2026-12-22T10:04:21+00:00",
-      "score": 30,
-      "importance_level": "low",
+      "title": "Mistral Discovery Launches as Open AI Science Research Team - Emergent",
+      "description": "Mistral Discovery Launches as Open AI Science Research Team Emergent",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFJET216R0xpTTg4bHJJNlhOUVNBbHp5T25EaTZYTWltOU1kQmZ5Z1RZUWZBTlJaNUh5QTVrYjU0Z290Q1VJLXFzcmhKRm1lNmU5cE1nbWpaemhWWHpyRjFWbTlxTXVDalF6WEdJQlRIMEIyU1plLVhRZ2ZZSXRSeEpzNDFOWHRY?oc=5",
+      "source": "Emergent",
+      "category": "Science",
+      "published": "2026-12-22T18:22:29+00:00",
+      "score": 44,
+      "importance_level": "medium",
       "score_reasons": [
+        "標題命中：discovery",
         "最近 6 小時發布"
       ]
     },
     {
-      "title": "Crypto retail usage a work in progress; Block fined for shoddy AML - CoinGeek",
-      "description": "Crypto retail usage a work in progress; Block fined for shoddy AML CoinGeek",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTVFHTFBGTC1PeWtuM01pTFBiUEt6aEVrYTVlXzJvQUgyM1BSLWpmV1d6RjFtdm4xSHg3UXBKSkxQTm9la1YwQ3hpeVN3S1hHR2kzMDUtcnhRZDFNeFpiWUxEVG9lc05lT3NkV1g0czh0elliT1poWTBPa3gtb3Q0VGZwWDhrNmZYSnRVQWZVa0s?oc=5",
-      "source": "CoinGeek",
+      "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - 24/7 Wall St.",
+      "description": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWNYS2ZLOERHUnJWemx3RFNvbmJNU3pvUWQyNHlqX2hzRVA0LXlWMGQxdUNJN2lueHBOMV9JTXd4MjF5RW1wRWVlaXY0MjhrUC05Z3M1ZWFWMzc5MXJBU0lfOFB3aTUydWpDcUpOZ1o5VExkU19GanZxSG0tYmtodGJCcEVNS1g0QlVZSFY5Qkl1M19IV3hKZXpFOWtjNjZFSUJWd1JkV0hOYmI2NGltYkI5eHpGVHRyWmM0b3M5b3YxYlpGcmV3Z3NEbGQ?oc=5",
+      "source": "24/7 Wall St.",
       "category": "Crypto",
-      "published": "2026-12-22T10:00:00+00:00",
+      "published": "2026-12-22T18:03:00+00:00",
       "score": 30,
       "importance_level": "low",
       "score_reasons": [
@@ -133,12 +109,12 @@
       ]
     },
     {
-      "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now - The Motley Fool",
-      "description": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSmRXZkQ4X3RpRmhEcV9fZVZvcFpHbHI0Y0Mzc2R4WXB2QnNfTGJ1R0VYTng2RjlscTJvU0pCSm1mLU1kZ3NlRERIOFdCUEM2MGhMNE9wWmJzRHYzSFMyRjNjYzRHWlZNNW4zUl9WLTl4UE1hbkxWYW5HRWZya3lBbGxQRlVYc0pOcHUyNE1yLU1KM1doaFFVenNlX0dXdExIOGctZFpYM2RfUmNadDJFRldRNFpEWk80YUdkQUtueHc0ZlJXbWYxdk8xSmQzUQ?oc=5",
-      "source": "The Motley Fool",
+      "title": "15 Artificial Intelligence Companies in Munich to Know - Built In",
+      "description": "15 Artificial Intelligence Companies in Munich to Know Built In",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYk1NV29XN2xaT3hoYnRZcGNqZFJiQU5VeGJCcDNkU09PZXY4Vk1wRHhpSFBybDhmeTJqUWJBSG1uaVc1UFZZUmJmR20yd2o5SW9wUENFekkyRmFKZk9GX1dQRU9pMUVsdUw4bg?oc=5",
+      "source": "Built In",
       "category": "AI",
-      "published": "2026-12-22T09:51:02+00:00",
+      "published": "2026-12-22T17:35:05+00:00",
       "score": 40,
       "importance_level": "medium",
       "score_reasons": [
@@ -147,74 +123,29 @@
       ]
     },
     {
-      "title": "Why are Bitcoin, Ethereum and XRP losing ground in range-bound trading? - FXStreet",
-      "description": "Why are Bitcoin, Ethereum and XRP losing ground in range-bound trading? FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORDhGel84U1AxbmM4OGNsQmRBMy1Ibl9xVkdpdFo1Q2FlRDQtU2l2cGpmVUxHVHEwNjJUVmNXeS1zd3p6aF9PTkNfTzhGOEcyTjJsaFk3NGdzdlMzOWNkN0VCMV9naWFnTl9pWF9JaVg2NnhnY2JuX21MZFhvU0hDc0FkTDB3R1JWVkI4ZE9KT05lZV8zRVFGUFJWRlBjY3M5LUlkam4zd0JFVjNEdGhlM3kzS09NQjlWSmU2c1ZlRktzZ09IR2NtZ3lpcVF1QjdyUWdj?oc=5",
-      "source": "FXStreet",
+      "title": "Crypto stock surges 30% after Bitcoin sale plan - TheStreet",
+      "description": "Crypto stock surges 30% after Bitcoin sale plan TheStreet",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNalVHZ3ZaYTdXNktUR0N2YzBkT3BmOE1YWGFmSjcwYWlpVkk0ZzhnbEhseDhPcnkxcnBIdEM5eDlDNnpyWExRS1RuS2Z1MXo5ZkJHVWc5SXNTdlJ3VkVGV2dURzcxSXdGV2xEa25xbDJJYm5uTlktbUN1NWxCLXpuVFVJZ2NBMXo3bFphOWk3NnM?oc=5",
+      "source": "TheStreet",
       "category": "Crypto",
-      "published": "2026-12-22T09:48:20+00:00",
-      "score": 56,
+      "published": "2026-12-22T17:00:00+00:00",
+      "score": 44,
       "importance_level": "medium",
       "score_reasons": [
         "標題命中：Bitcoin",
-        "標題命中：Ethereum",
         "最近 6 小時發布"
       ]
     },
     {
-      "title": "AI safety researcher discusses OpenAI shutting down one of its models - NPR",
-      "description": "AI safety researcher discusses OpenAI shutting down one of its models NPR",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM29FckV6ODYyVnVzQkpaaUgtT1lZTTN5aVlHbW1zaDJKZXpUNVphcXpteE9NcFlvbmhpdkJ3N3dPREJFTE1SeDdhR19jRU9FS0JmUURjMkRXTXpuMktZQVMxN3lyZmxndjA1ME5xZk9XbDFxczJBR1k4bFpBZGRVMmRLc2FGZUEzOXhuVWFyUXhIcTVhc1JNdjBqWUMyS25OUlZ5ckg0b2FVaGlaR09YQUlFcFA?oc=5",
-      "source": "NPR",
-      "category": "AI",
-      "published": "2026-12-22T09:46:08+00:00",
-      "score": 64,
-      "importance_level": "medium",
-      "score_reasons": [
-        "標題命中：OpenAI",
-        "標題命中：AI safety",
-        "最近 6 小時發布"
-      ]
-    },
-    {
-      "title": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior - NPR",
-      "description": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior NPR",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVVrdy1nYkVyOW50bk9Gai1JZ3NqQTd0UnpJd0llbWdKb1hSUGxxYUN2YWF2VkFlRGJYdVduX0syNDJ6ems2ZHJfSWtPVTFIUWMwWHU1Um9VblIxR1QweWdUUjFScnpxSHRMaERqbFhfZEx5S2tnWWFabGlyS3JQMVJYYmRDYlFmMC1VSg?oc=5",
-      "source": "NPR",
-      "category": "AI",
-      "published": "2026-12-22T09:18:24+00:00",
+      "title": "Circle's (CRCL) $300M Variational deal targets booming perpetual futures market - CoinDesk",
+      "description": "Circle's (CRCL) $300M Variational deal targets booming perpetual futures market CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeHhjVXp3emVSM2dxOURlOF9COEVMeEFza09lNXVqUGhZeTNyUzE5UmpxMTYwc2h5NGNvWXZtNTRna3l5MXdOZXhLWnhCSzJhWnR4MUx1M2RnY3pONmRmNTRnYmJ5bk1CWGZDOHUzNXh0dndOc3doOHA1WU9RMDlhZXRyaVVyQlhta2tBT3NaLTFla0xWTDN6UGZLSTZneTlMajdqelIxZTUyb2lOdGVyRDM1UHYwQlBqV1RGQ0xpYU40ZGF3ZE5iX1dreEZPMERTZldheTFn?oc=5",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "published": "2026-12-22T16:54:05+00:00",
       "score": 30,
       "importance_level": "low",
       "score_reasons": [
-        "最近 6 小時發布"
-      ]
-    },
-    {
-      "title": "A.I. Artificial Intelligence 4K UHD - film-authority.com",
-      "description": "A.I. Artificial Intelligence 4K UHD film-authority.com",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qV2RZaTdoSzNsMS1DSEVVX21mV2NmendnbkNac1RBYU5aT2VhWjJaUURlS1FJV1MzbWNlTjlodElaSTBwY2lNVG1ndlcxZjBxSGZYNFZUdG9SY1VjX3M3TV94Z3lUc0x5X3VORjcxWDNFQ3hvdmxmdHlvQzBfdw?oc=5",
-      "source": "film-authority.com",
-      "category": "AI",
-      "published": "2026-12-22T09:05:43+00:00",
-      "score": 40,
-      "importance_level": "medium",
-      "score_reasons": [
-        "標題命中：artificial intelligence",
-        "最近 6 小時發布"
-      ]
-    },
-    {
-      "title": "OpenAI offers some partners advanced AI models unavailable to public - Tech Xplore",
-      "description": "OpenAI offers some partners advanced AI models unavailable to public Tech Xplore",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOXA4WHkwakVJMUxueDI3LThCYWJmVzFSdjJhbW56eE1UNkFGd1ZaeWF0MUg3T3hDX0ViTHo3cWJmTFV3Nk1VOGdzTkx0R2lJODJMWmJyaGIxRUpzS2NWS1QxWG9fYWNGMUdnanZ2NjVHaTNZcnpFLWNPNWxmSkpsRHROX2FXU00?oc=5",
-      "source": "Tech Xplore",
-      "category": "AI",
-      "published": "2026-12-22T08:30:01+00:00",
-      "score": 62,
-      "importance_level": "medium",
-      "score_reasons": [
-        "標題命中：OpenAI",
-        "標題命中：AI model",
         "最近 6 小時發布"
       ]
     },
@@ -224,93 +155,214 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0RsU2kxUHVvaFlzbmRDdG14Z0FmMjZYM1hodUhTRllWRF9oT252ZFo1amJULVhJSVppSTRIZHNMdzdJdGxjOElNTDVNemFDSG1YREFtQmw3THowMW11R1UyYlZzenBxUW9ubmVRQVM1QUYwU2pvaGVZYjZLb2RqMl9kQlhPVjBiWi0tNzEwLUxxczBpaV9LTk14WFBVUVF4VXhiRkt3?oc=5",
       "source": "The Guardian",
       "category": "AI",
-      "published": "2026-12-22T08:30:00+00:00",
-      "score": 45,
-      "importance_level": "medium",
-      "score_reasons": [
-        "標題命中：artificial intelligence",
-        "重要事件：warning",
-        "最近 6 小時發布"
-      ]
-    },
-    {
-      "title": "11 ways to use artificial intelligence on the farm - Farm Progress",
-      "description": "11 ways to use artificial intelligence on the farm Farm Progress",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVdyaEhIaVlZV2VoMFJpamFpVVpvVTM5RW9DdVdMa3owcWVRYkM5QTQ1T3VQWGZ6c3JhQ0RWRVNfN08wd1k3NlV2WWJ5aTNrWnZnZDZDZ0ZlSGkyZFFwdlhobTFVMy1kNFBnMEZKazRUeWZ4eGNrWUZTc2NQWVZSQ0F3RVRMQlFQTEVwRjF5SWwtOUVN?oc=5",
-      "source": "Farm Progress",
-      "category": "AI",
-      "published": "2026-12-22T08:04:52+00:00",
+      "published": "2026-12-22T16:37:00+00:00",
       "score": 40,
       "importance_level": "medium",
       "score_reasons": [
         "標題命中：artificial intelligence",
-        "最近 6 小時發布"
+        "重要事件：warning",
+        "最近 24 小時發布"
       ]
     },
     {
-      "title": "COMMENTARY: Why AI models threaten to make sheep of us all - Reuters",
-      "description": "COMMENTARY: Why AI models threaten to make sheep of us all Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5",
+      "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua - The Journalist's Resource",
+      "description": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua The Journalist's Resource",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDMxa1BVVF9jdnZTa3NfejRzZUNPNHRqQVk4UVVkay1HNGFHaEVOY0NzQUxVZTBHeDdYYzhsYkF2OEVBaDZlcTRxUHpydUNiMU1EUWpjWmNTRTRpQmZmVlBUV0J2cTZLLU5jVUpZQ1pDdEJMR2dNcGx0UktUX0thYmM4SG1xVjVoQUxKTUg4NTJIVTBRY0pudkhEamVVLXpzLXo4Vg?oc=5",
+      "source": "The Journalist's Resource",
+      "category": "AI",
+      "published": "2026-12-22T16:05:31+00:00",
+      "score": 35,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：artificial intelligence",
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal - Yahoo",
+      "description": "Seven of the biggest scientific discoveries this year - and an exclusive reveal Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2NucHlPTmJpS1Z3dEFsY25wd0c2eElwTnlwYlFpdlY4MTJHZ2I3d1o1bWlyRndJOF85ZWJySXJWLXJSRUdWSHJLRGlJSGVfb2pxVzEtMXBqSkdaNG50NXRNS19vYlp5V2R3djA2OC1pU0ktV3hIY1dxalJkV0RxT1FuQzR5Nmt4T0w1R3Jaa2NVS2FoVmFIZ1JKTWlhNEp3b2NKNDI5MzA?oc=5",
+      "source": "Yahoo",
+      "category": "Science",
+      "published": "2026-12-22T15:49:08+00:00",
+      "score": 25,
+      "importance_level": "low",
+      "score_reasons": [
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "China's securities regulator vows to step up efforts against AI risks, state media says - Reuters",
+      "description": "China's securities regulator vows to step up efforts against AI risks, state media says Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
       "source": "Reuters",
       "category": "AI",
-      "published": "2026-12-22T07:59:21+00:00",
-      "score": 42,
+      "published": "2026-12-22T15:49:07+00:00",
+      "score": 25,
+      "importance_level": "low",
+      "score_reasons": [
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "Mistral Discovery: Open Science Research Team - Mistral AI",
+      "description": "Mistral Discovery: Open Science Research Team Mistral AI",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5",
+      "source": "Mistral AI",
+      "category": "Science",
+      "published": "2026-12-22T15:34:38+00:00",
+      "score": 39,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：discovery",
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027. - The Globe and Mail",
+      "description": "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027. The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQVnluTW0tOFFLUEdYWVR0ZHZfNF9lN3VvRE1vOTBnUGZDRFA2WVhKMEMyYmk5QThySHFIb1NjRndqdzF6OUFnSXZHS0d4M2JtQ0lHMEJ6YWNfY2JHRnBDWVF5ZlRUeF9kVE4zQ1VrbDR3c1ZKVXUwakVZZzdIN2JMWllHZnJTUE94dFZ3ZzltSmxzY3NweWJFd0s3SkR0QUM4ZlVxOE1nclRuS0tNd2c4ZXBuNXFmbGhqYzEzS2x3aUd3R3Y4ck1aWktDSTdjZldlN0lELUNpRERCU0JPclB3LUJZRmhaVWRfNURpejhydFdNV0xLUDhySWVPNUR3a0tVcjd0eU1TM0FRTnVaTzd6V1VGZFp4bEJoUUhTeTlrYzJjSFowRHlkSQ?oc=5",
+      "source": "The Globe and Mail",
+      "category": "AI",
+      "published": "2026-12-22T14:50:03+00:00",
+      "score": 40,
       "importance_level": "medium",
+      "score_reasons": [
+        "標題命中：artificial intelligence",
+        "重要事件：billion",
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "Decision models: The AI model family that doesn’t overthink - Computerworld",
+      "description": "Decision models: The AI model family that doesn’t overthink Computerworld",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUFRREVoekM1SW1xdzdTLWg4VkxFRG1lQ210VjZ1UTc3X0FqR1JvQ3FTTi1tTEtzZlh3VUNpY0ZJY21oS1pqdkdmcEp2eEc5U3hHUWJRbWdpQWcwcDhyUnlEYWdpUXZJYnEzN09CbUxtMXIxYlhWei1WVE5CSEYwNXdVRFhjLTFRaEl3ZWZnalZ6OXRfTjd2dEhhajVBeWZFUmUtUkNYYXlUb2R6?oc=5",
+      "source": "Computerworld",
+      "category": "AI",
+      "published": "2026-12-22T13:06:17+00:00",
+      "score": 37,
+      "importance_level": "low",
       "score_reasons": [
         "標題命中：AI model",
-        "最近 6 小時發布"
-      ]
-    },
-    {
-      "title": "Japan’s No. 2 brokerage Daiwa eyes crypto trading in 2027 ahead of ETF approval - Crypto News",
-      "description": "Japan’s No. 2 brokerage Daiwa eyes crypto trading in 2027 ahead of ETF approval Crypto News",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xN2VENFZhdHZqdUtZQW83M1JOeDhIWFd0OWFjUm5OX2EtcjZYT2VmVXVqOHlMeTN3T3pkR192eklfNEw4aGJGVzdBd21yYUIwUUp1MUNVOUJwbllfNEhYNXotZjFJRjF2QU5RQV9pNVFkN041?oc=5",
-      "source": "Crypto News",
-      "category": "Crypto",
-      "published": "2026-12-22T07:03:00+00:00",
-      "score": 39,
-      "importance_level": "low",
-      "score_reasons": [
-        "標題命中：ETF",
         "最近 24 小時發布"
       ]
     },
     {
-      "title": "Bitcoin pinned at $45,000 as ETF outflows continue - Investing.com",
-      "description": "Bitcoin pinned at $45,000 as ETF outflows continue Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjZkcEdJZ2RtNjdYRk1yZ3QzSmNmS1RpX3YxT2ViUTBZU0RYSFVJbDFYd2t0Y0RxNWdJNlNGQzJFeXlXTi00cEZfOU9MbTBJclBsTllyUmhjRFVVNU5VTEN5WlE5N3NXT29wX1cxR3pKbE1uRVREV0tLbm53YVZlT3YxMzNDRUM2QXJ5dlIxSVF0aUsyOWxZYzkzOXl2Ny1NTzFsdVlLOWZ3dENLUGdB?oc=5",
-      "source": "Investing.com",
+      "title": "India's science leap in 2026: The breakthroughs that pushed new boundaries - The Times of India",
+      "description": "India's science leap in 2026: The breakthroughs that pushed new boundaries The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjRaVFdzekxIVk8xbjkyVmhjcUpySnFqSkt1dWo4c3NRX0hVOVNOZEhLcVJ1YW9aZGdFS2lZX2dOcC1ScHoyODc0UTVuTWE5TS1jY185d3Q4SURWTWV1d0FTV3pqVDVlYmFIZnYzZEg2OWlTSHRJS092eXRoTFgzUjBpSVpwZTFZSUhqWXRmRFJhdV9kZ0U3NnJGTllKYVYyd2tBZ3pBZkpERWxiOTQ4cnBqS3ZhNGhrXzhYNE5BcUhydjJmQVlmNmtVcm1iUExHX2h5NWdBb3JBZw?oc=5",
+      "source": "The Times of India",
+      "category": "Science",
+      "published": "2026-12-22T13:00:00+00:00",
+      "score": 25,
+      "importance_level": "low",
+      "score_reasons": [
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "Can Bitcoin Protect Its Holders From Quantum Attacks Without a Hard Fork? - 24/7 Wall St.",
+      "description": "Can Bitcoin Protect Its Holders From Quantum Attacks Without a Hard Fork? 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObU1HdFFEdGRWTVM0RzUtU3NvanI0V3BwekMwb0FpVko3RVljT2hqSzlNTkxXanc4NUtIVUxwMzRBdFJkODd1MjNkckh1a2FKRHBQcEhQTEdqZExBRDg1UDJteFFoUkE4Z0ozR0RzdW95eEtMUlhSNlliWV9kQTVJb01BUmlNRk5JVzhDNURXSzgxaWxDUmNDMWlBRzV5RFkyRElJdWlmbU9jbkV1bzBSMDhqZTNlLUZCeHRTaUp3c1RGN1NOWTh2MXFVbw?oc=5",
+      "source": "24/7 Wall St.",
       "category": "Crypto",
-      "published": "2026-12-22T06:16:44+00:00",
-      "score": 53,
+      "published": "2026-12-22T12:23:00+00:00",
+      "score": 39,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：Bitcoin",
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "The Best Artificial Intelligence (AI) Stock Under $50 to Buy Before 2027 - The Motley Fool",
+      "description": "The Best Artificial Intelligence (AI) Stock Under $50 to Buy Before 2027 The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZYMjVmcXNhVUxZUXE3Y3JuY3JZNEh2WjhsU2xSWDBidU5TdUtJS0lyNUFfeW1pVF9MelRWb0VQWXVVeXFZb0NGMUVKWHZmUVd3TFhINWhablVqZFFYUVYzaGZaZ29HaFk1SXhZUlF2djNQUVZBOHZWTXB1dUJiY1lmV3BHZDBRWHBXdzBhenBDQzB2OFU5eTVKVS1yWFpMT0dJeWowaHNpRTBQN1dUVW1n?oc=5",
+      "source": "The Motley Fool",
+      "category": "AI",
+      "published": "2026-12-22T11:30:02+00:00",
+      "score": 35,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：artificial intelligence",
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right. - Nasdaq",
+      "description": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right. Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2gzOU1WZGNKRUtIWDlGd1ZqczNUdUM4dWVfMkg3NjFjVkFZMGtqQ21JZ3FIczRKdjdCY29qNW9HX0oyTm9yR0FROWF5enBsaGlBMVdCOV91UV9QUmROeGRFdmtTVnI4SVREa090aHVjU0hSRjhjaTZCUVU4Z2VPcWNObkFGR2txb2FvUW5EaFQ3VE1paTVmRjVpajg5VjYzZjBGaHNySy11a1BPUDJV?oc=5",
+      "source": "Nasdaq",
+      "category": "Crypto",
+      "published": "2026-12-22T11:26:00+00:00",
+      "score": 25,
+      "importance_level": "low",
+      "score_reasons": [
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right. - The Motley Fool",
+      "description": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right. The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3VLbEVHOFhLZHdpQ1UtMnczYjFqYnZLeWNXc3NDZU9ad3dSdnFXU29sUEdBZjllMmpGb21FRTRiNGxVMUpGVTVzUTl0bzlPSV9tOW96ZTA5RHFGbU05VzcyMGNlbHlYNlEwZUU1NDRPLWZkSndyX0RaSktpQWxrTTNQcE1BXzh6alM2UnRabkJWRzRiOVliSDV5RTQ4WWNsYzRaNmc2Z3RqUG1oaGVrYmNIOXVnZjdYY1F6WEN1QjNwTGpYSVFCR2Jmc05RVDE4?oc=5",
+      "source": "The Motley Fool",
+      "category": "Crypto",
+      "published": "2026-12-22T11:06:01+00:00",
+      "score": 25,
+      "importance_level": "low",
+      "score_reasons": [
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now - Nasdaq",
+      "description": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPalowZXdvVEE1NHIyLUdmdDdwM3d2NWtpMjhFMmowU01Mam5va3BWa3ByMDc3a2NVWXQ3Y3pIdTNXMFVsbmJ3OUhhUkNMNk1CVW1qd20wZ243aGRQaG8ycEpYZ1VSazZnZVRjS2tmdDBhQW5wNmJyQ2RwbGtLb29xWGw0R01yYlJ2ZE1OQWFyd0U3NXAxRkphd094dk1QTlludTVRcXhkLUd5WFk?oc=5",
+      "source": "Nasdaq",
+      "category": "AI",
+      "published": "2026-12-22T10:11:00+00:00",
+      "score": 35,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：artificial intelligence",
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "Crypto retail usage a work in progress; Block fined for shoddy AML - CoinGeek",
+      "description": "Crypto retail usage a work in progress; Block fined for shoddy AML CoinGeek",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTVFHTFBGTC1PeWtuM01pTFBiUEt6aEVrYTVlXzJvQUgyM1BSLWpmV1d6RjFtdm4xSHg3UXBKSkxQTm9la1YwQ3hpeVN3S1hHR2kzMDUtcnhRZDFNeFpiWUxEVG9lc05lT3NkV1g0czh0elliT1poWTBPa3gtb3Q0VGZwWDhrNmZYSnRVQWZVa0s?oc=5",
+      "source": "CoinGeek",
+      "category": "Crypto",
+      "published": "2026-12-22T10:00:00+00:00",
+      "score": 25,
+      "importance_level": "low",
+      "score_reasons": [
+        "最近 24 小時發布"
+      ]
+    },
+    {
+      "title": "Crypto Today: Bitcoin, Ethereum and XRP lose ground amid extended range trading - FXStreet",
+      "description": "Crypto Today: Bitcoin, Ethereum and XRP lose ground amid extended range trading FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORDhGel84U1AxbmM4OGNsQmRBMy1Ibl9xVkdpdFo1Q2FlRDQtU2l2cGpmVUxHVHEwNjJUVmNXeS1zd3p6aF9PTkNfTzhGOEcyTjJsaFk3NGdzdlMzOWNkN0VCMV9naWFnTl9pWF9JaVg2NnhnY2JuX21MZFhvU0hDc0FkTDB3R1JWVkI4ZE9KT05lZV8zRVFGUFJWRlBjY3M5LUlkam4zd0JFVjNEdGhlM3kzS09NQjlWSmU2c1ZlRktzZ09IR2NtZ3lpcVF1QjdyUWdj?oc=5",
+      "source": "FXStreet",
+      "category": "Crypto",
+      "published": "2026-12-22T09:48:20+00:00",
+      "score": 51,
       "importance_level": "medium",
       "score_reasons": [
         "標題命中：Bitcoin",
-        "標題命中：ETF",
+        "標題命中：Ethereum",
         "最近 24 小時發布"
       ]
     },
     {
-      "title": "5 Cryptocurrencies That Could Outperform Bitcoin in 2027 - 24/7 Wall St.",
-      "description": "5 Cryptocurrencies That Could Outperform Bitcoin in 2027 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOGdxem41WkZoNnZ3U3h4VGIyamY3cUlUQkZoNVRBZHZ1OVFUMTBrQkdkYWtZa25KTm9Tem53WHQyaEpGdjg1R1UtZzNWekpMdmhsN3p0aV83QVR2ZEFUODZxNy1NV1Z1UXhGWldOMnYxd3Y5NjFXNHlfUE1GQ3dlQ2tYcmxnd0t1ZFplUnRKeks0NjYxRGN4Z3AyV3pwLVRkRThpY0J4NzZfRXdJbmFPLVo3Smlldw?oc=5",
-      "source": "24/7 Wall St.",
-      "category": "Crypto",
-      "published": "2026-12-21T23:16:00+00:00",
-      "score": 39,
-      "importance_level": "low",
-      "score_reasons": [
-        "標題命中：Bitcoin",
-        "最近 24 小時發布"
-      ]
-    },
-    {
-      "title": "Lewis County, Wash., Ratifies AI Contract, Policy Changes - GovTech",
-      "description": "Lewis County, Wash., Ratifies AI Contract, Policy Changes GovTech",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmRGdEVqMHNUaENGRmVCTjBReHlFczFuLUFNSGdtQnRxYWN6OVVsdy1qZktCNXUxbVVRZXFGZjc4TUNvcXZneURxOThVeEFoZ1RyWFZpMjZDeTBwY1NXZUZtNnlkWWlfSkhLN2ZORjFlb0lnODhqcTFjbndkWDdhSnRQd192RXhBNzJsVFgtQVd3Yk1YZTkzdWhndXhKU2M4Y3kw?oc=5",
-      "source": "GovTech",
+      "title": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior - NPR",
+      "description": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior NPR",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVVrdy1nYkVyOW50bk9Gai1JZ3NqQTd0UnpJd0llbWdKb1hSUGxxYUN2YWF2VkFlRGJYdVduX0syNDJ6ems2ZHJfSWtPVTFIUWMwWHU1Um9VblIxR1QweWdUUjFScnpxSHRMaERqbFhfZEx5S2tnWWFabGlyS3JQMVJYYmRDYlFmMC1VSg?oc=5",
+      "source": "NPR",
       "category": "AI",
-      "published": "2026-12-21T22:55:41+00:00",
+      "published": "2026-12-22T09:18:24+00:00",
       "score": 25,
       "importance_level": "low",
       "score_reasons": [
@@ -318,30 +370,17 @@
       ]
     },
     {
-      "title": "Idled Nomura Crypto Team Plays Padel as Bank Puts Trades on Hold - Bloomberg.com",
-      "description": "Idled Nomura Crypto Team Plays Padel as Bank Puts Trades on Hold Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWZqVnlkMUgtS2tDYzZ5T1VUUklxdFJsNXN0dVZJT3BCWmJac1dnU01kWHRqc3dxREFKNzdmOWY0U2R3U1lGWUxmTEd0TVpCdWJ3Mmd2cVZ4UldybEs2aG1fM25NemVaSzJKVE1HX1lCeXFhdWF0M044T2xsMG5QVy13bkhHbDJQeDNVNVp2eC1MTlJkUGRUbEhkQklZYWpYUThLV0hwbkx5c1ZsT3NoQzR5UUZYZw?oc=5",
-      "source": "Bloomberg.com",
-      "category": "Crypto",
-      "published": "2026-12-21T20:56:43+00:00",
-      "score": 32,
+      "title": "News - Army Research Office celebrates 75 years of scientific discovery shaping the future force - DVIDS",
+      "description": "News - Army Research Office celebrates 75 years of scientific discovery shaping the future force DVIDS",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVhVcGFKOG96dGhuTHJfZTd3QXZHUG5mWlRyQ0htbENleGs4LWlTOFd4Z3JDQUFhTG1RblRwVnNUSUlCYWUzNWM5NXJLY0ctbTJKdVhVckVRdXJCOENJT0p0a1RMOGk4WUJ1Q3BoTFlkUjB6WXFYME92TEp1cUhnZ2xYeEt0TlVoWDhYcTM1R01Rb2R3UktDVE9rbWZiNkZRa1hRYUEybFdPbUlQSHE4VWpFMUlxSDFsOHNz?oc=5",
+      "source": "DVIDS",
+      "category": "Science",
+      "published": "2026-12-21T19:29:00+00:00",
+      "score": 34,
       "importance_level": "low",
       "score_reasons": [
-        "重要事件：ban",
-        "最近 24 小時發布"
-      ]
-    },
-    {
-      "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree. - CoinDesk",
-      "description": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree. CoinDesk",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTBPZmZSTy1oSzhpVVcwbzVMdUhVM1Znc09yanpoeTZrNkdMQ21lTWZLMXIzUHpCTUFzOWhhY25zNXdrTmc5ZzRxZHBEa0h3Y09yRWNOLUc5cG0xV0dyQ1pxd1JmN0xsQzk1UXlPZ1oyR20wb2YtY2tPQ3JmY3ZzejB2ZjBQWEdhZ0haUF9IM2JrcmdjdDQ5UFp5WFNaWFpiTHNCaFdrbUVaZkpCRm9MUC1fdEhxYWFHVzhrVmJYQW1BSjBJRVVMc2FDUQ?oc=5",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "published": "2026-12-21T17:59:52+00:00",
-      "score": 25,
-      "importance_level": "low",
-      "score_reasons": [
-        "最近 24 小時發布"
+        "標題命中：discovery",
+        "最近 3 天發布"
       ]
     },
     {
@@ -351,11 +390,11 @@
       "source": "Fortune",
       "category": "Crypto",
       "published": "2026-12-21T17:03:27+00:00",
-      "score": 37,
+      "score": 32,
       "importance_level": "low",
       "score_reasons": [
         "標題命中：Ethereum",
-        "最近 24 小時發布"
+        "最近 3 天發布"
       ]
     },
     {
@@ -365,24 +404,23 @@
       "source": "Banking Exchange",
       "category": "Crypto",
       "published": "2026-12-21T14:12:42+00:00",
-      "score": 32,
+      "score": 27,
       "importance_level": "low",
       "score_reasons": [
         "重要事件：ban",
-        "最近 24 小時發布"
+        "最近 3 天發布"
       ]
     },
     {
-      "title": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market - The Motley Fool",
-      "description": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJvajc0UV9TXy1YclpQSGtfMmV2VjNLQnBwakNnREZNbFBOSGN0b1dvSW5TcTNYUXRmY0F5TmhSZzdqQ2lObTRQaE9ZNEFTbl85YnpvbnRxRnJKUkM5V2FKbVJIcTJhV0pUQUxDRVp1YXJ2MU5Lc2tJUi1sbXptRzNjQnlpaEx4aVhyX1lrUEVnNEZPN0E4WHJ0dzZxNGgwMzNpZlJxajVLWVY0VFU2U3VWTUozZlFKSFNFM1Jpc29XUXNidmw2MjktSXF1dllaazdRZ3JtQmRDS0Y5NGRwOUp0eXZJdw?oc=5",
-      "source": "The Motley Fool",
-      "category": "Finance",
-      "published": "2026-12-20T16:01:01+00:00",
-      "score": 34,
+      "title": "The Nazis destroyed a Jewish research institute; now its discoveries are being revived - Ynetnews",
+      "description": "The Nazis destroyed a Jewish research institute; now its discoveries are being revived Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wUG5RaXU4Q2JEX0FtOS14dTVubzU4VTBPXzN4cmJaUDRFRHE3ZUliVnF5S1lRclN4bTFmWW90eFpNZDd5N1MxOGJvUmtGbmR4QlFhSlpoSzJlVGhubjlESllCLUxzekk?oc=5",
+      "source": "Ynetnews",
+      "category": "Science",
+      "published": "2026-12-21T06:37:34+00:00",
+      "score": 20,
       "importance_level": "low",
       "score_reasons": [
-        "標題命中：inflation",
         "最近 3 天發布"
       ]
     },
@@ -397,6 +435,49 @@
       "importance_level": "low",
       "score_reasons": [
         "最近 3 天發布"
+      ]
+    },
+    {
+      "title": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/7 Wall St.",
+      "description": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYVBUaGtiVmxWcGdzRGlaMkRGLW5uWjYxcEY5RmhKZHQxQ1EtMnVoSUdzeW1IZnNwMVl0Ym96MVpVcXBNbkpzdUhmTEpRT2pJZHJmbnBFQk1rc3dGeV82cmVXbXI1UHdTLWhVZ19hcUdDczlPNW1rNEVPeWY1cHZJVF9tckppemJrVE93ZnFJT3lLdm9NLU5fclF0ejdEbzVHRHE4S2dnbUxqWUVDNUFDZ0ZKaUtQcjB0ZVZJRzVBTkY4VEpQOE9FdkFVdVhjZDFMc1laU05R?oc=5",
+      "source": "24/7 Wall St.",
+      "category": "Crypto",
+      "published": "2026-12-19T23:19:00+00:00",
+      "score": 46,
+      "importance_level": "medium",
+      "score_reasons": [
+        "標題命中：Bitcoin",
+        "標題命中：Ethereum",
+        "最近 3 天發布"
+      ]
+    },
+    {
+      "title": "Crypto Market Update: Senate Fills Four SEC, CFTC Seats - Nasdaq",
+      "description": "Crypto Market Update: Senate Fills Four SEC, CFTC Seats Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3RnN2NCbnFVVnRobVEtSVpsY0dFMWI1RXhRc0xlNE1OQ1dnMXlwUXowekFTSDdEX005WFhFaWpSdEJSaFVZRHdZWTRkaWdlODB3SXB6d1dHUTIzQ24zZ3k1djZtMFdHQWFMRTNIXzJyeEdYRnozckJybVNCaXlJLTAxUFdsODNUdFJWbmlB?oc=5",
+      "source": "Nasdaq",
+      "category": "Crypto",
+      "published": "2026-12-18T20:05:00+00:00",
+      "score": 31,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：SEC",
+        "最近 7 天發布"
+      ]
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era - blog.google",
+      "description": "Google’s 2026 year in review: Research breakthroughs for the agentic era blog.google",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5",
+      "source": "blog.google",
+      "category": "Science",
+      "published": "2026-12-18T19:59:04+00:00",
+      "score": 33,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：research breakthrough",
+        "最近 7 天發布"
       ]
     },
     {
@@ -430,6 +511,19 @@
       ]
     },
     {
+      "title": "Introducing Claude Conjectures - Anthropic",
+      "description": "Introducing Claude Conjectures Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+      "source": "Anthropic",
+      "category": "Science",
+      "published": "2026-12-17T17:02:28+00:00",
+      "score": 15,
+      "importance_level": "low",
+      "score_reasons": [
+        "最近 7 天發布"
+      ]
+    },
+    {
       "title": "Asian stock markets climb amid renewed faith in AI boom - Al Jazeera",
       "description": "Asian stock markets climb amid renewed faith in AI boom Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS042a2F1WGg5U2RhRlZSZFBWYlU3WjNCaS1zOVdlLS1ZU25QSzFxc3dMLXdEN2RTbHNERnNGb1g3Q0wyQURuR043Z29DWmVNcEFWVnF6QXJHS1JvOW03NFlFcnlBZ0Mtcm1nbXA2TEJlUnFrQV94cFJlUTFOQTlzcExqV3FCYTRhdVFfU3JjdHFUaGFhZjFoWXVFY1c0a3R5N0HSAacBQVVfeXFMTmNhc3pxd283S1k3RGhINGFxczdIVGozZ1FVYWxLUUttQ1BPZW9mY1pvUHJSQ2FZWERiemlzUmpjcG56T2JDOUJ5b0sxMVZickZOTlcyUjZmZVpaUjJwRV9jZGpIUXUwSWljSTFYdlEwUE9pUGdZTEJjSHU3WW9yYTRvNXM4cmk2ZnNrTFljX041SkhMRTJ3bWxXSVJoeG5fUnhUWHZHak0?oc=5",
@@ -443,17 +537,15 @@
       ]
     },
     {
-      "title": "Crypto Market Update: S&P Gives Ethereum Top Blockchain Risk Score - Nasdaq",
-      "description": "Crypto Market Update: S&P Gives Ethereum Top Blockchain Risk Score Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3ZmSjd1V0l6cTdjUDN5TW56YUc5bkhqOHhJMHg5MXVUcnRjblNRVXZiUEdrVjl0MVdYcjFFSzZXcVl1QlQ2eDRYWFhrbUhUdl9FZExZZTVuaUhhNEs5VkFSV1Ewa3ZnRVEzOHNuQkFTU2J5RGpJcTIxZXZCTWRXRHBVVDU2THYyamx0VWtwT1kybVpxMU9JQUdJWkQ?oc=5",
-      "source": "Nasdaq",
-      "category": "Crypto",
-      "published": "2026-12-16T20:05:00+00:00",
-      "score": 35,
+      "title": "The Coolest Tech Gifts of the Year Are Here, and Every One Will Still Make it to You in Time for Christmas! - Popular Mechanics",
+      "description": "The Coolest Tech Gifts of the Year Are Here, and Every One Will Still Make it to You in Time for Christmas! Popular Mechanics",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CWnlJS3czczg1aGdxUW1hQjZNSjUtcklCRXNVWTdxc3NHY3I0RXUwQlpBTnZ0TDVuOXFNbVhsRVYzN29mVWNOWXE0RDZoRlo0MUNzR05RSTBoUmJ0VFRJc28yUFJhWlA5cFZ1dmVNNzZsVHJ2SkJkZFlB?oc=5",
+      "source": "Popular Mechanics",
+      "category": "Technology",
+      "published": "2026-12-16T19:31:00+00:00",
+      "score": 15,
       "importance_level": "low",
       "score_reasons": [
-        "標題命中：Ethereum",
-        "標題命中：blockchain",
         "最近 7 天發布"
       ]
     },
@@ -464,10 +556,24 @@
       "source": "Invesco",
       "category": "Finance",
       "published": "2026-12-15T14:18:32+00:00",
-      "score": 15,
+      "score": 10,
       "importance_level": "low",
       "score_reasons": [
-        "最近 7 天發布"
+        "沒有命中目前設定的重要事件關鍵詞"
+      ]
+    },
+    {
+      "title": "Crypto ‘crisis’ prompts reappraisal of ETF products and strategies among some investors - Pensions & Investments",
+      "description": "Crypto ‘crisis’ prompts reappraisal of ETF products and strategies among some investors Pensions & Investments",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOW1KVmtYb0x5ME12MWdQX1Y3RFpnZ0lYczVnUWZDaXNnM3diTW5fRWxNNzJ0SFg0RG1lTjhYVVVIV20wTFNlQV9hWUhBemMzRXpvTm90aHRvTFd3YjdIMzJGaXhuSVRxZEVDUXUwWlBLSlpYVGRSVzlpWkFjLWhrR05VTEZKbXFWMzVuZHJHRUp2R0NUN2ZWUzgxNDdZUWtBYl9oSEt6YVRrUlJjV09fc0h0ZHlSZ0Nt?oc=5",
+      "source": "Pensions & Investments",
+      "category": "Crypto",
+      "published": "2026-12-14T13:00:00+00:00",
+      "score": 33,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：ETF",
+        "重要事件：crisis"
       ]
     },
     {
@@ -497,6 +603,19 @@
       ]
     },
     {
+      "title": "New Materials Science Center to spark discovery through cross-discipline research - UC Santa Cruz - News",
+      "description": "New Materials Science Center to spark discovery through cross-discipline research UC Santa Cruz - News",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rSXc4dmtHWTB2TmNjQWkwc2htSG5ia2pJcl9CQnhuZ1o3eUJhTWxXaU5zQ0E1cm1hc180R1VRanFGTHBjTVFycVV3TmFvZkdtQ2lGLVQwZEtXVU1TQ0lDT0owS0JCZw?oc=5",
+      "source": "UC Santa Cruz - News",
+      "category": "Science",
+      "published": "2026-12-10T23:28:13+00:00",
+      "score": 24,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：discovery"
+      ]
+    },
+    {
       "title": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
       "description": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic Business Insider",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdYNUZKZkF4aU50X0lGVnJUTUR3dWxxVDJwQkx6MUQ4VjROUV9wZGJHajJwaG11Z3hScDNIUnFzVEQ3QXVmaHI1SmNSX1pHN2c5TFpWT0JUQXBRVTFDbUlnZTN3ZFBRRnNqN2E1QnNBQ2ctVDZ5SFlqejZUVHc4cmlnd0V0MThDdTB4dVA3by0tLTFlWldmRl9Bcw?oc=5",
@@ -523,6 +642,58 @@
       ]
     },
     {
+      "title": "The Year in Discovery: Defining Breakthroughs of 2026 - UC San Diego Today",
+      "description": "The Year in Discovery: Defining Breakthroughs of 2026 UC San Diego Today",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeS1URW9FYjNGTDVmUXBvdEN4XzdYOEFOcnFGQi0wa01CTWc3cDZfX1VuMjFtdHcwUjg5YVVYZUU4YW9WdFJyQ0E2WGxzZWxoR3IxOF9XQkxQdG9qWGdoZTNfSFhOb3l2Rk0xcnRCcXJzQ3Z6aGxuY09STU93bmhxT0tIZnY2YUpBZXJBbktR?oc=5",
+      "source": "UC San Diego Today",
+      "category": "Science",
+      "published": "2026-12-10T08:00:00+00:00",
+      "score": 24,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：discovery"
+      ]
+    },
+    {
+      "title": "Clarivate launches Web of Science DeepR, connecting research discovery, full text and AI - Clarivate",
+      "description": "Clarivate launches Web of Science DeepR, connecting research discovery, full text and AI Clarivate",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVU96RVlrT1ZvLVVVbXEyRzNlT3Nzdnd1Sm9hREZoeTVuN2ItblNNQTFmYmcxY0NVWXdtTFZMeTV1TEhrOVN4OUVrN01OOWdDdW44cE1wVGhVM2JJME42S3ktdUVxRGwwRWxlV2RFYVU4UG9ObVl0bkI5VlhkZFdYdWNVWHU4VU1RQWZXVG9YRXdXWm5WRTNpYVE5bGhvOFNlSFhqdWRkNUtQR3Z4QmdZLUVsT0k?oc=5",
+      "source": "Clarivate",
+      "category": "Science",
+      "published": "2026-12-10T08:00:00+00:00",
+      "score": 24,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：discovery"
+      ]
+    },
+    {
+      "title": "Gizmos and Gadget Technology: Latest Tech Trends & Consumer Innovations Shaping the Future - techbusinessnews.com.au",
+      "description": "Gizmos and Gadget Technology: Latest Tech Trends & Consumer Innovations Shaping the Future techbusinessnews.com.au",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtVk5Kall5TXRoN20tMGN1aXI3OF83R2V1YzVxNmdiTGpscXk1VXN6bFA2RGdoODRobmx0SXIxcmpWOTJaMWE1ZjIySkRGVkI4TjdhZFhHUVVQSm96ejIzODVFZGlKbUhBdTczUHJfZ1R5dw?oc=5",
+      "source": "techbusinessnews.com.au",
+      "category": "Technology",
+      "published": "2026-12-08T08:00:00+00:00",
+      "score": 18,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：innovation"
+      ]
+    },
+    {
+      "title": "FAU’s ‘Art of Science’ Captures the Beauty Behind Discovery - Florida Atlantic University",
+      "description": "FAU’s ‘Art of Science’ Captures the Beauty Behind Discovery Florida Atlantic University",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tNENSZ296clBWZkdQeTA4b1lVTWdYWFZUZ21vUU9qbC1lRDVxZXI0TGt6NXFrWEM2aWVUUjlfV2pFenV2eUtxUE9mdkRaYTZBU3FreTk4NEdPZl9TeTdfcGptLTZ4aDA?oc=5",
+      "source": "Florida Atlantic University",
+      "category": "Science",
+      "published": "2026-12-07T08:00:00+00:00",
+      "score": 24,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：discovery"
+      ]
+    },
+    {
       "title": "Sam Altman says startups with '3 founders and a fleet of AI agents' offer a glimpse of the future economy - Business Insider",
       "description": "Sam Altman says startups with '3 founders and a fleet of AI agents' offer a glimpse of the future economy Business Insider",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQWNkNUw0MlJ3TzJxemJjR1dTQVQxcFFsZURsZTZEVUZsaXBhVDRhR0pDVFA5Z3d1cG8takk0eTQxR2JQcUpRcTZaSDdQbl9nbE13UDBYYmlRenFOZkJoMWNxM3BRSG01bFZhdDRRZHAxdk5yam5nTUNwRVBXNEFnTk5VTTVYYXBJUnJHV1ZGeGFhOG1SVjVwUFJfbGRpUQ?oc=5",
@@ -533,6 +704,32 @@
       "importance_level": "low",
       "score_reasons": [
         "標題命中：startup"
+      ]
+    },
+    {
+      "title": "Five interdisciplinary research projects receive Academy of Data Science Discovery Fund awards - Virginia Tech News",
+      "description": "Five interdisciplinary research projects receive Academy of Data Science Discovery Fund awards Virginia Tech News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iNGJ1TENhNkgtbVN6emYzVUdCZXNLODZUSjRGSlRQVDQ3SkhjcVdJWDIxSmVNZGdnaVNpS2NVSjNWMGFPSVJENUs0M1lDVFg4NDg4RWp5X20yYk8wWXZXOEFPeldfQnczVUNVeVpZMzdyVVZ6Q01NSkM4a2dKZw?oc=5",
+      "source": "Virginia Tech News",
+      "category": "Science",
+      "published": "2026-12-02T19:41:21+00:00",
+      "score": 24,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：discovery"
+      ]
+    },
+    {
+      "title": "PBL Technology extends specialist life science commercialization expertise to maximize the value of research discoveries - News-Medical",
+      "description": "PBL Technology extends specialist life science commercialization expertise to maximize the value of research discoveries News-Medical",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNlJTR2RBTmpDRGV4MzUxOFRqVkViT3RJY2FOS25SWkNySjd3OTVCaWx5X21LQXctblZDNk5NX1Y2UzFzR0Z6S2ZVMlVHOW5nU2VfWHpjMkVZS1ozSjE0eTRVbGNoUnZ1X0N4QTB3a1pZX0FXd2dJd0NxNEJSZk0zeWpiVUVMUEJKRDdoTjMzNU1pWTk3M05NWldYSDJWN0h1d1BaV1dYSlAyVTQwcVFPVFY1bWsxNEk2T2x5c2FURFcyZEViYjRQZzlvdGhIa3I2VnJqbG1OMzh0Sm9lX01XcWZaczdkOU5GRy1DNUtLX2hYbzVNcXBzNU5fdTI?oc=5",
+      "source": "News-Medical",
+      "category": "Science",
+      "published": "2026-12-01T08:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
       ]
     },
     {
@@ -568,6 +765,19 @@
       "source": "Ahram Online",
       "category": "Business",
       "published": "2026-11-25T08:00:00+00:00",
+      "score": 18,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：startup"
+      ]
+    },
+    {
+      "title": "Dubai courts global IT companies, startups for AI push - The Economic Times",
+      "description": "Dubai courts global IT companies, startups for AI push The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNb3ZlUjBrOTNDR3RYM2dfYkhvc1NMWV83T25hbXlXamloN0hyMlhWbUJqbWROVXhubVI4ejF4djdTWmJrVmxEdl9acHlDbTRQX3I0SlB5VmF5VUNxZGFLWmhKMVVvLUdERTh2c1ZURmo2SlA2NGgtZjFGUENFQng2QlpLS2FFS3prQ0xyM3ItS0h6S01QWXN5T0lRVEE5TVc2UU1PNk1FQnVqaE5VMXQtWllOT0k4b3ZkeFM1STNzaC1wUk1OSXpUYzFzcDhBMzZ5NnliWXRCQWFSM2EwZXpoaE1QOHlJTnV3WC1EbGR0MUpZdExPVmpWT2Fhbi1EWUswWE400gGIAkFVX3lxTE1sbTN5azhZRGFfQjVWakxta1JnRk44YkVCTmpseGlkSy1tTUJPdWp5R0g0bmdKUWN1dHAxOFlrWEpUOFR4N3JnTGtBTW5wWnV3R3dxM09xR3ZGcGphTk9pSVN1WGF5bWhPaDBtVldJVXhael9hd2lzam9wOWo5YzUtWDJ0T0c1OHRZalZiNzFhakRXaTJsV2x0T3VSS2VVblJrTDcya1hVVG5tczI5MnFCM2tUMFQwWjVjbzlFSmR0U3VPQTlhVFFxeUZKaDdTMktJeVBsbTJsTkhtWFBWX3FDMTdoamxMUEhYYUJuODVGTU5BLWxnTW8wTFE2U3dQa3I4MUpTRnlKeQ?oc=5",
+      "source": "The Economic Times",
+      "category": "Business",
+      "published": "2026-11-21T08:00:00+00:00",
       "score": 18,
       "importance_level": "low",
       "score_reasons": [
@@ -628,6 +838,19 @@
       ]
     },
     {
+      "title": "Our new blog for science - OpenAI",
+      "description": "Our new blog for science OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xMG5vSllDdjVHa3N1MmhSV2VBMnJIZ0tMcXg3dzJmY2ZvS2V3Zk9zaXRZY1h5enlLRzJDMURCbUZjN3ZJNnJuR1g2TnMxZ1hOaXdZQ21paTRXLWJ4dDl3?oc=5",
+      "source": "OpenAI",
+      "category": "Science",
+      "published": "2026-11-15T08:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
+      ]
+    },
+    {
       "title": "The Midterms Rattled AI Stocks. Here’s What to Watch in the Broader Economy. - Council on Foreign Relations",
       "description": "The Midterms Rattled AI Stocks. Here’s What to Watch in the Broader Economy. Council on Foreign Relations",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYmFpVS01Q3l5T29kbVQ3aDFZcjhnRmNaano4c1hXdHJTYnB3bFJXakY2V2w3U044VmhSd29JaWV6ZUUxbVFEUGV0Z3dHaXo4TVJpZXBCYnVXLU5jZGxzc0dhNkxFZUVyWFZQVk55R0RFdl9adjItMUkyMG9TVG9IQkV2Tk5YN2hadk1qcFJ3dDFicXlMMlhzSGVDV3JuM0gzQXRJeQ?oc=5",
@@ -641,29 +864,16 @@
       ]
     },
     {
-      "title": "U.S. stocks surge, and the Dow soars 1,500 points as Brent oil's price drops below $95 per barrel - PBS",
-      "description": "U.S. stocks surge, and the Dow soars 1,500 points as Brent oil's price drops below $95 per barrel PBS",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkpVS2U5RVFxaEtXOFd1Q2RQWEdZd0x6c1g5bTJtTnZBR3kya185cnZOTkFCTW83eDE4aUNvVk91NmV1ckltdVUxZXZkczY0R3hrRFZOSzJld1lHWEkxdDlQX0dwaWJiZE9pY0xod1pFUEJaTnkxdjY4bGp2Unk0YjJoMWNOTzlDS2RmeXhpaDRESWVrTnFTVGxsYmVPZGYwMkZnaWtUZ2I0MEVvVkRyWExNNDlXTTFIVUFuWEJwVm5mUXBaUFBjaQ?oc=5",
-      "source": "PBS",
-      "category": "Finance",
-      "published": "2026-11-04T08:00:00+00:00",
-      "score": 10,
-      "importance_level": "low",
-      "score_reasons": [
-        "沒有命中目前設定的重要事件關鍵詞"
-      ]
-    },
-    {
-      "title": "North Carolina's startup boom masks job losses at older businesses - The Business Journals",
-      "description": "North Carolina's startup boom masks job losses at older businesses The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGZ1TWp2bVUyTElGWjJVWW80RjFaMTV3Vkg2WnFvVE9RbEI2NS1MVGFMcTBfV2xNR013OHc4dmpxVDhaSUNYZ1ZzS3hON0puQU5ZckpUUWFXb3ZJSl9tT0ctYTlrQngwNlFwVHNmSWhwZnZvSzFpQ2VxZDFvTTVqeERhdXFwX3hZNUFJdmRtMXVTa3NqdnF1b25XbFZFYVRMQ3dta0ZR?oc=5",
-      "source": "The Business Journals",
-      "category": "Business",
-      "published": "2026-10-26T07:00:00+00:00",
+      "title": "13 Tech Innovations That Actually Earn Your Time - Gadget Review",
+      "description": "13 Tech Innovations That Actually Earn Your Time Gadget Review",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ddm13SVdBN0xOZy1vN1V1TlhDMFpHS1EzYlltYlcxa0pkNmZyakFxakl3RGV4YkhWd01RejJFc0Q2bUNOMjN4Y0VMa1ljdzI5UnlzcVFqQkRDSEpyY2lydU5UYk1oV0lORWhRTHRSUzdhaEhDYkpTU2lCWXR1Q3c?oc=5",
+      "source": "Gadget Review",
+      "category": "Technology",
+      "published": "2026-10-22T07:00:00+00:00",
       "score": 18,
       "importance_level": "low",
       "score_reasons": [
-        "標題命中：startup"
+        "標題命中：innovation"
       ]
     },
     {
@@ -712,6 +922,58 @@
       "source": "The New York Times",
       "category": "Finance",
       "published": "2026-10-02T07:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
+      ]
+    },
+    {
+      "title": "More swings for bond yields rattle financial markets worldwide - PBS",
+      "description": "More swings for bond yields rattle financial markets worldwide PBS",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdjVnUHRMT1hta0t4WHB0RzAzWFEyQUxQTVE3VW9SWVpEZEo5TURhQWRpNXlZR0M1VWhnVUxNWDZtV0pEajQyekQ4dzVQdUF5WDNQWHBCZTd1VlZlalRNMHdPT2FFS3A1VWN4c01qVHQ5U1NPelhTS0d3S1NmY1lvSTU1OTFzZXdCMDBxM1I1RVhhWk1iNGV1c3lfSUFCbGh20gGmAUFVX3lxTE9lcFBsc051bnpGQ0o1QjVuTEtySko2ZW1DOXRNQWlYVG1sQ2d3RDZaSU1rZUdRMVp3TTB6WUtzaEdzRWhEQ1FzM3piYWJEVWhPazlmcFEzWlVGSFZBVFJVQ2Q2UmxGY1IwV2dJTGhxU0w2NU9Yckp2bGFvSDZhdGh6MnlhY0V3VzNTLUxwM2ppUVZuYjRreWJ3ajJPNlZ5dm1rNkJTaWc?oc=5",
+      "source": "PBS",
+      "category": "Finance",
+      "published": "2026-10-01T07:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
+      ]
+    },
+    {
+      "title": "The Cost of Capital Is Rising. Did Stocks Get the Memo? - J.P. Morgan",
+      "description": "The Cost of Capital Is Rising. Did Stocks Get the Memo? J.P. Morgan",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOTJEU29oXzlGNHBuT2FzQ0tkdFJGWkZTeWVZXzdXV1JvLWJSZjdmaTNJckkwNmY0N2NMeXpPNnFJVEljbnJudmV4cDRsTFpCWjdZSGRBYnEwVXBtcGVkME03UU1vcDhiak1wbWlxNzBYODBrbF90WkhxSjE0ZGt6ZFFHNVBKUEtQWmhWVTFZT191eENhcC1hVno0SDlTdDlDbjR3MWdNTzBXQjVHQm9IWHhBZ2dYMU5YMTY2Qk1NcU05U05Kdmd6b1lrY04?oc=5",
+      "source": "J.P. Morgan",
+      "category": "Finance",
+      "published": "2026-09-18T07:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
+      ]
+    },
+    {
+      "title": "The Best of IFA 2026: 10 Groundbreaking Gadgets You Can (and Can't) Buy in America - PCMag",
+      "description": "The Best of IFA 2026: 10 Groundbreaking Gadgets You Can (and Can't) Buy in America PCMag",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTd2eFZzelEzZG14TVpQWUJOTUd6SVRybU5FSkhrZ1pXMDF2UVZkcWFPTmp6ZWVlc3JWREZGS1JGWG5KNWVsUEEyX1duaDRHN25TN1ptWEV3S3lSaGZ1LXlKVERJYUNRUUE0NmpucnpOYnFjWUlrVE5DWndnZ3ZPY0pWbzlCOGhjS29JOUtDMFpKUzQwemprbUphWTlGdw?oc=5",
+      "source": "PCMag",
+      "category": "Technology",
+      "published": "2026-09-04T07:00:00+00:00",
+      "score": 18,
+      "importance_level": "low",
+      "score_reasons": [
+        "重要事件：breaking"
+      ]
+    },
+    {
+      "title": "13 Modern Tech Gadgets That Already Vanished - Gadget Review",
+      "description": "13 Modern Tech Gadgets That Already Vanished Gadget Review",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pZ3JYaVhwYjJCMkFNUld2LVZYd0ZEUkxHWmVVYWtUSE5kRU0tWG9mSHhuNTBCNURaZHY2U0N2TkpQMURoNTVPV3ZtckpDX2lPZlhBaGcwUWJGaVhMbWlFQTJXQ3dXckZ2eXBPOHRHVXNrUERMSHFGdGp3?oc=5",
+      "source": "Gadget Review",
+      "category": "Technology",
+      "published": "2026-09-03T07:00:00+00:00",
       "score": 10,
       "importance_level": "low",
       "score_reasons": [
@@ -785,6 +1047,19 @@
       ]
     },
     {
+      "title": "Tech Behind It: A Modern Destination for Technology News, AI Insights, Gadgets, and Digital Innovation - ANI News",
+      "description": "Tech Behind It: A Modern Destination for Technology News, AI Insights, Gadgets, and Digital Innovation ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZi1faFFmZmh2MmRhYi10TUtsN1RSemVQclpVRnpLcFlCMUdmYm4wbUV4dmNCNFE5eTQwVVkwSHpNZHhnRFppQXRWU1RWNnBHM2RvMUhvci1TRjFrSC0zR3lTY09rdnhmSi1CUGxDWXExU21qWDhxY1BHV0pQT0NrM3pCTS1ZbGIyRXNnYmx6OUFnSkhoQ0UzMTlSTWVkajRabHNUU2FrRVhSSDBQVjZPWmhoR05iMXVob3had3ZNRWhNSkU0TE1aeGZOWWE1ZDQtSHFlUTNrdXZRdDBPS2FpQnhNdHo?oc=5",
+      "source": "ANI News",
+      "category": "Technology",
+      "published": "2026-08-18T07:00:00+00:00",
+      "score": 18,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：innovation"
+      ]
+    },
+    {
       "title": "The 25 companies and organizations defining Ohio’s AI economy - Ohio Tech News",
       "description": "The 25 companies and organizations defining Ohio’s AI economy Ohio Tech News",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0V1dCWWx6UWZxTlREYnpFUmVwdUdrQ2hmT1REcFNwY08zY0pyWUF4eHJFQlpNUHBpU1ZVUXZ5QUM2OTFfQ0FXV1FBeExhLTRranlKblJCR1RxczVSa3E2NXN5Qno2NHB3T0phWUE5Mmw?oc=5",
@@ -850,16 +1125,29 @@
       ]
     },
     {
-      "title": "The AI economy is redrawing Canada’s startup map - The Globe and Mail",
-      "description": "The AI economy is redrawing Canada’s startup map The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQjlZc3RHQWZlN0FvVXVSRWd4Y0RUS0pVOHVFM0l3VTd0dHlKdDV2N3pQdVd5SWhlN3I0elRxaXZJeFR5ekllWHRTbDg4eGxDc0NyUG4tQjFlaExQUUhYa3dxYVp1MHZtSUd4X04xcHFCWUVKOEJnOWQyQ3NiOFhCVzlwcl9lYjVYZVdXNHFfdWtsb3VUeV9rbzNsYTUyVExDSU0xVnpyZkM?oc=5",
-      "source": "The Globe and Mail",
-      "category": "Business",
-      "published": "2026-06-28T07:00:00+00:00",
-      "score": 18,
+      "title": "LLMs and Math Combine to Map Human Decision-Making - Neuroscience News",
+      "description": "LLMs and Math Combine to Map Human Decision-Making Neuroscience News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBib3ExQ1R5VWJoRkhfS2hERmhKSnl1NENkMGdmdHhLY3ZabDNSeV9TeXh2NXRybGlxU09JdmhBLTdVc0pYQVYxU3pXRmRuWVIwWVZ1Y2NfNWtXWG5RcVZBcmtpSTZOZlR1aVF0TGFTdzZrSEF4SHNwaDVwQWdpUQ?oc=5",
+      "source": "Neuroscience News",
+      "category": "Psychology",
+      "published": "2026-07-03T07:00:00+00:00",
+      "score": 24,
       "importance_level": "low",
       "score_reasons": [
-        "標題命中：startup"
+        "標題命中：neuroscience"
+      ]
+    },
+    {
+      "title": "The Best Smart Home Devices We've Tested for 2026 - PCMag",
+      "description": "The Best Smart Home Devices We've Tested for 2026 PCMag",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95U2FuOUtjQlczODRyczJiVWRnUXZBNjBFTVUwOU9JR0o1QW90cG5uSnZXcm9VZ19DUk8zcFZWU2loOGg1aW5kVFluR192VC0xSmgxeE94c3ZZNkV2eDUwSmpISjhDdw?oc=5",
+      "source": "PCMag",
+      "category": "Technology",
+      "published": "2026-06-17T07:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
       ]
     },
     {
@@ -873,6 +1161,19 @@
       "importance_level": "low",
       "score_reasons": [
         "標題命中：startup"
+      ]
+    },
+    {
+      "title": "Software will become 'essentially free,' warns Anthropic CEO Amodei - The News International",
+      "description": "Software will become 'essentially free,' warns Anthropic CEO Amodei The News International",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT3d0dmVKeDlEODlLMjlyRXNJZkdjRjdWUE1WTEhxaWVfZS0xM0xBaXZvRVJTWWMya3FDZnBTeU1NbU9MSFpTMElKQWY4ZGMtNGIySzliTEFKdWFBTWVCZDljY3VpVXh6WXpYRXlROThhazI4cFpFLVJZNUlxSmtCZFI2dERRbTFMb2JtUTFzUXdkU0VyeUpHdDhhbWJHckhoVFJvOHdMenRGQdIBpgFBVV95cUxPNmVJLTJCbVdjYjdCUzV3eUJFWEZjQXNsZlRfbEo4RHV3RExqNU41YlVudnUwVVBkRk4tYjkwVFhZd2RkUkk2czNMQUp3NHkyOVRiV2t2ZTJSclhzQmtmTU15LTBTVl9Va20zSkpiWlNGaVd1R2NlQml5S050RlR3aXlYeXUxODRKQzNqS1RiZHl1SzNBalFVaElXMUFvanN5Q013bm9R?oc=5",
+      "source": "The News International",
+      "category": "Technology",
+      "published": "2026-05-18T07:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
       ]
     },
     {
@@ -899,6 +1200,32 @@
       "importance_level": "low",
       "score_reasons": [
         "沒有命中目前設定的重要事件關鍵詞"
+      ]
+    },
+    {
+      "title": "Gabbard plans to shift coveted, CIA-backed high-tech fund to her office - Politico",
+      "description": "Gabbard plans to shift coveted, CIA-backed high-tech fund to her office Politico",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR3M2UUpqQzhmc2NnRFRsZmV6cDVkZjdUZEVWTFNuQXhnLW5jamo2dmtwMmpDSDdWa2VxcEQ0TWJNUXRPMFctVTdUWHFndTRyN3JQWUI3TGNjeHBYWnV0NWd4MWFpWGlvTVFvd1QxYVBycXREQXhNeG1iYld0YVFlWA?oc=5",
+      "source": "Politico",
+      "category": "Technology",
+      "published": "2026-03-23T07:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
+      ]
+    },
+    {
+      "title": "Circular Economy Startups to Watch in 2026 - Earth911",
+      "description": "Circular Economy Startups to Watch in 2026 Earth911",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sODJqUDk2ZktmY184LVZTWVk0aHlBVTlNSFRhQjNQTGZ5aGlYbWJtNkVmaTN0Zk1PczB6aXdFbWpEV2xiZk45WlNVNlhZLXJxZTIzWkxDLWdiM3ZlcVNIb1hpRW9EY1JxekdTajNSakV2dm9BajVaUGpwUFJKZw?oc=5",
+      "source": "Earth911",
+      "category": "Business",
+      "published": "2026-02-26T08:00:00+00:00",
+      "score": 18,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：startup"
       ]
     },
     {
@@ -955,16 +1282,29 @@
       ]
     },
     {
-      "title": "Studying the Brain Behind Love - Southern Connecticut State University",
-      "description": "Studying the Brain Behind Love Southern Connecticut State University",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjOVRudFRIb0RvRk16UmZWWHNnWGZOVC1nVzk5S1dyRTZ3MjQ4eXZnemVFcS1ISE1QOWYtZ2Y3NHQwOVNnOGRFakJadzFnS0p4dEVLOXZGd012UzZCLUROaW0zV09WWXBpQUFSUG1VcDhPZkhLeGZ3QzFR?oc=5",
-      "source": "Southern Connecticut State University",
-      "category": "Psychology",
-      "published": "2026-02-06T08:00:00+00:00",
+      "title": "As a tech critic, these are my technology predictions for 2026 - The Independent",
+      "description": "As a tech critic, these are my technology predictions for 2026 The Independent",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSWQxU2FHRloyaGtvbHQ5TmMwaFJfMXYtN2psNk0zZzludUI2WGJjeEd5ODJ6cmtDTW8ybXcyd2VZTHlCQ0l5UU9OOWRvYXZydEZfVF9uREJUaktHOFZCTHJzbzNPLTd3TWlfd3NYQ1JhSlZDbWphV1BHLWlWOFpreDlyNVE3NXZvWWJmc2NfbjBPclR0cHpjQ2JB?oc=5",
+      "source": "The Independent",
+      "category": "Technology",
+      "published": "2026-01-05T08:00:00+00:00",
       "score": 10,
       "importance_level": "low",
       "score_reasons": [
         "沒有命中目前設定的重要事件關鍵詞"
+      ]
+    },
+    {
+      "title": "The 5 coolest gadget innovations of 2025 - Popular Science",
+      "description": "The 5 coolest gadget innovations of 2025 Popular Science",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GVS1BQkpzbGJsblE5aG9YVTZ0S05xOUltRkxERU9LQS1xNDMyRlE5UFpUT3ExNTBTUjk2Q0hQZmZfUy0wTU96eFk0Q1Q0cEIwaWMyNHYtb0E4ZzdXc2hTR09QWkRHTEJxOGc?oc=5",
+      "source": "Popular Science",
+      "category": "Technology",
+      "published": "2025-12-23T08:00:00+00:00",
+      "score": 18,
+      "importance_level": "low",
+      "score_reasons": [
+        "標題命中：innovation"
       ]
     },
     {
@@ -987,6 +1327,45 @@
       "source": "Nature",
       "category": "Psychology",
       "published": "2025-07-02T07:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
+      ]
+    },
+    {
+      "title": "44 cool gadgets: Our pick of the best new tech for 2025 - BBC Science Focus Magazine",
+      "description": "44 cool gadgets: Our pick of the best new tech for 2025 BBC Science Focus Magazine",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aOV9DLTJ6ekpBLTFLb1JfRTNlbkZhUFJOdk9fNkM4dzQ2WXdDSHNsQVR2TS1XSUxYOWdGbDZBeHFZZTUxd1VaeFphZ2l5SVVHdHc1UElmNDR0dWEzbUlvd2VpSTcwbWZfV1ZN?oc=5",
+      "source": "BBC Science Focus Magazine",
+      "category": "Technology",
+      "published": "2024-12-19T08:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
+      ]
+    },
+    {
+      "title": "I Reviewed 75+ Gadgets This Year. These 10 Were My Favorite - Forbes",
+      "description": "I Reviewed 75+ Gadgets This Year. These 10 Were My Favorite Forbes",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGlObjlJZG96anBCZUxyN0lnOVZtNThkamFKWEFEVEJoajBNT3FUNUgwWjlvZHNZXzRhYjk4SHFVcWZIeGk0TUNPQ1ZCN1lJYTdibmlUcnQxS1FxMnZ5c09PVXZWeXg2NU81d0MxeHpvVU9fSVVYa3drbGxxcTlkMHRKaGVCY0F0aEZIWGpLaExYZUZkeUV4NFZTclRTeFdhQnZTQ09qSUhKQVJrME85eDFn?oc=5",
+      "source": "Forbes",
+      "category": "Technology",
+      "published": "2023-12-26T08:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
+      ]
+    },
+    {
+      "title": "8 Ways to Find the Latest Tech Gadgets and Trends - MakeUseOf",
+      "description": "8 Ways to Find the Latest Tech Gadgets and Trends MakeUseOf",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tamE5R0ROUlYwTW5ocWt1ZTU5RDNJRmp1X2pYdjFmc0RfbFQzbmVSMm1DZkJyWmhQSkFVaDBBR3BVM2NJMlZuajdTTHFFOVN3eE9aRHpBajh5YV9vaDh2UGlXM0lxSkU0QmJFQjRyLWg?oc=5",
+      "source": "MakeUseOf",
+      "category": "Technology",
+      "published": "2023-06-08T07:00:00+00:00",
       "score": 10,
       "importance_level": "low",
       "score_reasons": [
@@ -1018,10 +1397,20 @@
       "score_reasons": [
         "標題命中：neuroscience"
       ]
+    },
+    {
+      "title": "The Most Improved Tech of the Past Ten Years - Gizmodo",
+      "description": "The Most Improved Tech of the Past Ten Years Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOW9XVnZyRW5KdHp6SkVCZ3EtcG9TMW1rVzZHM1NQcVB4UVRONjRacEZYMHlGTXh4Yk5ZX1JTd083UnRmRUhkamdWaG9xYTI1aGs2NmJBQ3l1VHhQVmFhbk5iZEZCMmUydWNvdjh0QnMwRG1HWHowZGM1cURqai1CTQ?oc=5",
+      "source": "Gizmodo",
+      "category": "Technology",
+      "published": "2019-12-20T08:00:00+00:00",
+      "score": 10,
+      "importance_level": "low",
+      "score_reasons": [
+        "沒有命中目前設定的重要事件關鍵詞"
+      ]
     }
   ],
-  "errors": [
-    "Technology: HTTP Error 429: Too Many Requests",
-    "Science: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
